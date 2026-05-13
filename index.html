@@ -1,0 +1,3166 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>English Daily Guide — Learn Everyday English</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <style>
+      :root {
+        --bg: #0f0f14;
+        --bg2: #16161e;
+        --bg3: #1e1e2a;
+        --border: rgba(255, 255, 255, 0.08);
+        --text: #f0f0f8;
+        --text2: #9090b0;
+        --text3: #5a5a7a;
+        --accent: #7c6aff;
+        --accent2: #4ecdc4;
+        --accent3: #ff6b6b;
+        --accent4: #ffd93d;
+        --card: #1a1a24;
+        --glow: rgba(124, 106, 255, 0.15);
+      }
+      [data-theme="light"] {
+        --bg: #f5f5fa;
+        --bg2: #ffffff;
+        --bg3: #eeeef8;
+        --border: rgba(0, 0, 0, 0.08);
+        --text: #1a1a2e;
+        --text2: #555580;
+        --text3: #9090b0;
+        --accent: #5b47e0;
+        --accent2: #2aa89e;
+        --accent3: #e04040;
+        --accent4: #c0960a;
+        --card: #ffffff;
+        --glow: rgba(91, 71, 224, 0.08);
+      }
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      body {
+        font-family: "Sora", sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        min-height: 100vh;
+        transition:
+          background 0.3s,
+          color 0.3s;
+      }
+      .hindi {
+        font-family: "Noto Sans Devanagari", sans-serif;
+      }
+      ::-webkit-scrollbar {
+        width: 5px;
+        height: 5px;
+      }
+      ::-webkit-scrollbar-track {
+        background: var(--bg2);
+      }
+      ::-webkit-scrollbar-thumb {
+        background: var(--accent);
+        border-radius: 99px;
+      }
+
+      /* HEADER */
+      header {
+        position: sticky;
+        top: 0;
+        z-index: 100;
+        background: var(--bg2);
+        border-bottom: 1px solid var(--border);
+        backdrop-filter: blur(20px);
+        -webkit-backdrop-filter: blur(20px);
+      }
+      .header-inner {
+        max-width: 1400px;
+        margin: 0 auto;
+        padding: 14px 20px;
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        flex-wrap: wrap;
+      }
+      .logo {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-size: 20px;
+        font-weight: 700;
+        color: var(--accent);
+        white-space: nowrap;
+      }
+      .logo-icon {
+        width: 38px;
+        height: 38px;
+        border-radius: 10px;
+        background: var(--accent);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #fff;
+        font-size: 18px;
+        box-shadow: 0 0 20px var(--glow);
+      }
+      .search-wrap {
+        flex: 1;
+        min-width: 200px;
+        position: relative;
+      }
+      .search-wrap input {
+        width: 100%;
+        padding: 10px 16px 10px 42px;
+        border-radius: 12px;
+        border: 1.5px solid var(--border);
+        background: var(--bg3);
+        color: var(--text);
+        font-family: "Sora", sans-serif;
+        font-size: 14px;
+        transition:
+          border 0.2s,
+          box-shadow 0.2s;
+        outline: none;
+      }
+      .search-wrap input:focus {
+        border-color: var(--accent);
+        box-shadow: 0 0 0 3px var(--glow);
+      }
+      .search-wrap .search-icon {
+        position: absolute;
+        left: 14px;
+        top: 50%;
+        transform: translateY(-50%);
+        color: var(--text3);
+        font-size: 14px;
+      }
+      .search-wrap .clear-btn {
+        position: absolute;
+        right: 12px;
+        top: 50%;
+        transform: translateY(-50%);
+        color: var(--text3);
+        font-size: 12px;
+        cursor: pointer;
+        display: none;
+        width: 20px;
+        height: 20px;
+        border-radius: 50%;
+        background: var(--bg3);
+        align-items: center;
+        justify-content: center;
+        border: 1px solid var(--border);
+      }
+      .theme-btn {
+        width: 40px;
+        height: 40px;
+        border-radius: 10px;
+        border: 1.5px solid var(--border);
+        background: var(--bg3);
+        color: var(--text2);
+        cursor: pointer;
+        font-size: 16px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: all 0.2s;
+        flex-shrink: 0;
+      }
+      .theme-btn:hover {
+        border-color: var(--accent);
+        color: var(--accent);
+      }
+
+      /* STATS BAR */
+      .stats-bar {
+        background: var(--bg2);
+        border-bottom: 1px solid var(--border);
+      }
+      .stats-inner {
+        max-width: 1400px;
+        margin: 0 auto;
+        padding: 10px 20px;
+        display: flex;
+        gap: 10px;
+        align-items: center;
+        flex-wrap: wrap;
+      }
+      .stat-pill {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        padding: 5px 12px;
+        border-radius: 99px;
+        font-size: 12px;
+        font-weight: 500;
+        background: var(--bg3);
+        color: var(--text2);
+        border: 1px solid var(--border);
+      }
+      .stat-pill .num {
+        color: var(--accent);
+        font-weight: 700;
+      }
+
+      /* TABS */
+      .tabs-wrap {
+        max-width: 1400px;
+        margin: 0 auto;
+        padding: 16px 20px 0;
+        display: flex;
+        gap: 6px;
+        flex-wrap: wrap;
+      }
+      .tab-btn {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        padding: 8px 16px;
+        border-radius: 10px;
+        font-size: 13px;
+        font-weight: 500;
+        border: 1.5px solid var(--border);
+        background: transparent;
+        color: var(--text2);
+        cursor: pointer;
+        transition: all 0.2s;
+      }
+      .tab-btn:hover {
+        border-color: var(--accent);
+        color: var(--accent);
+      }
+      .tab-btn.active {
+        background: var(--accent);
+        color: #fff;
+        border-color: var(--accent);
+        box-shadow: 0 4px 20px var(--glow);
+      }
+
+      /* CATEGORY FILTERS */
+      .cat-filters {
+        max-width: 1400px;
+        margin: 0 auto;
+        padding: 12px 20px 0;
+        display: flex;
+        gap: 6px;
+        flex-wrap: wrap;
+        align-items: center;
+      }
+      .cat-lbl {
+        font-size: 11px;
+        color: var(--text3);
+        font-weight: 500;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+        margin-right: 4px;
+      }
+      .cat-btn {
+        padding: 4px 12px;
+        border-radius: 99px;
+        font-size: 12px;
+        font-weight: 500;
+        border: 1px solid var(--border);
+        background: transparent;
+        color: var(--text2);
+        cursor: pointer;
+        transition: all 0.15s;
+        display: flex;
+        align-items: center;
+        gap: 4px;
+      }
+      .cat-btn:hover {
+        border-color: var(--accent);
+        color: var(--accent);
+      }
+      .cat-btn.active {
+        color: #fff;
+        border-color: transparent;
+      }
+
+      /* MAIN GRID */
+      .main-wrap {
+        max-width: 1400px;
+        margin: 0 auto;
+        padding: 16px 20px 40px;
+      }
+      .result-count {
+        font-size: 12px;
+        color: var(--text3);
+        margin-bottom: 12px;
+        padding: 4px 0;
+      }
+
+      /* WORD GRID */
+      .words-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+        gap: 10px;
+      }
+      .word-card {
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 14px;
+        padding: 14px 16px;
+        transition: all 0.2s;
+        cursor: default;
+        position: relative;
+        overflow: hidden;
+      }
+      .word-card::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 3px;
+        height: 100%;
+        background: var(--accent);
+        opacity: 0;
+        transition: opacity 0.2s;
+      }
+      .word-card:hover {
+        border-color: var(--accent);
+        transform: translateY(-2px);
+        box-shadow: 0 8px 30px var(--glow);
+      }
+      .word-card:hover::before {
+        opacity: 1;
+      }
+      .word-top {
+        display: flex;
+        align-items: flex-start;
+        justify-content: space-between;
+        gap: 8px;
+      }
+      .word-num {
+        font-size: 10px;
+        color: var(--text3);
+        font-weight: 600;
+        letter-spacing: 0.05em;
+      }
+      .word-badge {
+        padding: 2px 8px;
+        border-radius: 99px;
+        font-size: 10px;
+        font-weight: 600;
+        flex-shrink: 0;
+      }
+      .badge-verb {
+        background: rgba(78, 205, 196, 0.15);
+        color: var(--accent2);
+      }
+      .badge-noun {
+        background: rgba(124, 106, 255, 0.15);
+        color: var(--accent);
+      }
+      .badge-adj {
+        background: rgba(255, 107, 107, 0.15);
+        color: var(--accent3);
+      }
+      .badge-phrase {
+        background: rgba(255, 217, 61, 0.15);
+        color: var(--accent4);
+      }
+      .badge-adv {
+        background: rgba(255, 167, 61, 0.15);
+        color: #ff9a3c;
+      }
+      .word-en {
+        font-size: 17px;
+        font-weight: 600;
+        color: var(--text);
+        margin-top: 4px;
+        line-height: 1.3;
+      }
+      .word-hi {
+        font-size: 13px;
+        color: var(--text2);
+        margin-top: 4px;
+        line-height: 1.5;
+      }
+
+      /* SENTENCE CARDS */
+      .sentences-list {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+      }
+      .sen-card {
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 14px;
+        padding: 16px 18px;
+        transition: all 0.2s;
+        display: grid;
+        grid-template-columns: auto 1fr auto;
+        gap: 14px;
+        align-items: start;
+      }
+      .sen-card:hover {
+        border-color: var(--accent);
+        box-shadow: 0 6px 24px var(--glow);
+      }
+      .sen-idx {
+        font-size: 11px;
+        color: var(--text3);
+        font-weight: 700;
+        padding-top: 2px;
+        letter-spacing: 0.05em;
+        min-width: 32px;
+      }
+      .sen-body {
+        flex: 1;
+      }
+      .sen-en {
+        font-size: 15px;
+        font-weight: 600;
+        color: var(--text);
+        line-height: 1.5;
+      }
+      .sen-hi {
+        font-size: 13px;
+        color: var(--text2);
+        margin-top: 4px;
+        line-height: 1.6;
+      }
+      .sen-right {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-end;
+        gap: 4px;
+      }
+      .sen-badge {
+        padding: 3px 10px;
+        border-radius: 99px;
+        font-size: 10px;
+        font-weight: 600;
+        white-space: nowrap;
+      }
+      .copy-btn {
+        width: 28px;
+        height: 28px;
+        border-radius: 8px;
+        background: var(--bg3);
+        border: 1px solid var(--border);
+        color: var(--text3);
+        cursor: pointer;
+        font-size: 11px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: all 0.15s;
+      }
+      .copy-btn:hover {
+        background: var(--accent);
+        color: #fff;
+        border-color: var(--accent);
+      }
+
+      /* SECTION TITLES */
+      .section-head {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        margin: 20px 0 10px;
+        padding-bottom: 8px;
+        border-bottom: 1px solid var(--border);
+      }
+      .section-head-icon {
+        width: 28px;
+        height: 28px;
+        border-radius: 8px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 13px;
+      }
+      .section-head-title {
+        font-size: 13px;
+        font-weight: 600;
+        color: var(--text);
+        text-transform: uppercase;
+        letter-spacing: 0.06em;
+      }
+      .section-head-count {
+        font-size: 11px;
+        color: var(--text3);
+        background: var(--bg3);
+        padding: 2px 8px;
+        border-radius: 99px;
+        margin-left: auto;
+      }
+
+      /* TOAST */
+      .toast {
+        position: fixed;
+        bottom: 24px;
+        right: 24px;
+        z-index: 999;
+        background: var(--accent);
+        color: #fff;
+        padding: 10px 18px;
+        border-radius: 12px;
+        font-size: 13px;
+        font-weight: 500;
+        box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+        transform: translateY(20px);
+        opacity: 0;
+        transition: all 0.3s;
+        pointer-events: none;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
+      .toast.show {
+        transform: translateY(0);
+        opacity: 1;
+      }
+
+      /* EMPTY STATE */
+      .empty-state {
+        text-align: center;
+        padding: 60px 20px;
+        color: var(--text3);
+      }
+      .empty-state i {
+        font-size: 40px;
+        margin-bottom: 12px;
+        display: block;
+      }
+      .empty-state p {
+        font-size: 15px;
+      }
+
+      /* PROGRESS BAR */
+      .progress-bar {
+        height: 3px;
+        background: var(--bg3);
+        border-radius: 99px;
+        margin: 12px 0 0;
+        overflow: hidden;
+      }
+      .progress-fill {
+        height: 100%;
+        background: linear-gradient(90deg, var(--accent), var(--accent2));
+        border-radius: 99px;
+        transition: width 0.4s ease;
+      }
+
+      /* HERO */
+      .hero {
+        max-width: 1400px;
+        margin: 0 auto;
+        padding: 20px 20px 0;
+        display: flex;
+        align-items: center;
+        gap: 16px;
+        flex-wrap: wrap;
+      }
+      .hero-title {
+        font-size: clamp(22px, 4vw, 32px);
+        font-weight: 700;
+        color: var(--text);
+        line-height: 1.2;
+      }
+      .hero-title span {
+        color: var(--accent);
+      }
+      .hero-sub {
+        font-size: 14px;
+        color: var(--text2);
+        margin-top: 4px;
+        line-height: 1.6;
+      }
+
+      /* MOBILE RESPONSIVE */
+      @media (max-width: 640px) {
+        .words-grid {
+          grid-template-columns: 1fr 1fr;
+        }
+        .sen-card {
+          grid-template-columns: auto 1fr;
+        }
+        .sen-right {
+          display: none;
+        }
+        .word-en {
+          font-size: 15px;
+        }
+      }
+      @media (max-width: 400px) {
+        .words-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      /* ANIMATIONS */
+      @keyframes fadeUp {
+        from {
+          opacity: 0;
+          transform: translateY(12px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+      .word-card,
+      .sen-card {
+        animation: fadeUp 0.3s ease forwards;
+      }
+
+      /* TYPING ANIMATION */
+      @keyframes blink {
+        50% {
+          opacity: 0;
+        }
+      }
+      .cursor {
+        display: inline-block;
+        width: 2px;
+        height: 1em;
+        background: var(--accent);
+        animation: blink 1s infinite;
+        vertical-align: text-bottom;
+        margin-left: 2px;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- HEADER -->
+    <header>
+      <div class="header-inner">
+        <div class="logo">
+          <div class="logo-icon">
+            <i class="fa-solid fa-book-open-reader"></i>
+          </div>
+          <div>
+            <div style="font-size: 16px; line-height: 1">English Daily</div>
+            <div style="font-size: 10px; font-weight: 400; color: var(--text2)">
+              Beginners Guide
+            </div>
+          </div>
+        </div>
+        <div class="search-wrap">
+          <i class="fa-solid fa-magnifying-glass search-icon"></i>
+          <input
+            type="text"
+            id="search"
+            placeholder="Search words, meanings, sentences..."
+            oninput="handleSearch(this.value)"
+          />
+          <div class="clear-btn" id="clearBtn" onclick="clearSearch()">
+            <i class="fa-solid fa-xmark"></i>
+          </div>
+        </div>
+        <button
+          class="theme-btn"
+          onclick="toggleTheme()"
+          id="themeBtn"
+          title="Toggle Dark/Light Mode"
+        >
+          <i class="fa-solid fa-moon"></i>
+        </button>
+      </div>
+    </header>
+
+    <!-- STATS BAR -->
+    <div class="stats-bar">
+      <div class="stats-inner">
+        <div class="stat-pill">
+          <i
+            class="fa-solid fa-spell-check"
+            style="color: var(--accent); font-size: 11px"
+          ></i
+          ><span class="num" id="wordCount">1000</span> Words
+        </div>
+        <div class="stat-pill">
+          <i
+            class="fa-solid fa-comments"
+            style="color: var(--accent2); font-size: 11px"
+          ></i
+          ><span class="num" id="senCount">1000</span> Sentences
+        </div>
+        <div class="stat-pill">
+          <i
+            class="fa-solid fa-eye"
+            style="color: var(--accent4); font-size: 11px"
+          ></i
+          >Showing
+          <span class="num" id="showCount" style="margin: 0 2px">1000</span>
+          results
+        </div>
+        <div style="margin-left: auto; flex-shrink: 0">
+          <div
+            class="stat-pill"
+            style="
+              background: rgba(124, 106, 255, 0.1);
+              border-color: var(--accent);
+              color: var(--accent);
+            "
+          >
+            <i class="fa-solid fa-star" style="font-size: 10px"></i> Beginners
+            Guide
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- HERO -->
+    <div class="hero">
+      <div>
+        <div class="hero-title">
+          Rozana ki <span>English</span> seekho<span class="cursor"></span>
+        </div>
+        <div class="hero-sub">
+          1000 words + 1000 sentences — with Hindi meanings. Search, filter,
+          copy — sab aasaan!
+        </div>
+      </div>
+    </div>
+
+    <!-- TABS -->
+    <div class="tabs-wrap">
+      <button
+        class="tab-btn active"
+        id="tab-words"
+        onclick="switchTab('words')"
+      >
+        <i class="fa-solid fa-spell-check"></i> Words (1000)
+      </button>
+      <button
+        class="tab-btn"
+        id="tab-sentences"
+        onclick="switchTab('sentences')"
+      >
+        <i class="fa-solid fa-comments"></i> Sentences (1000)
+      </button>
+    </div>
+
+    <!-- CATEGORY FILTERS -->
+    <div class="cat-filters" id="catFilters">
+      <span class="cat-lbl"
+        ><i class="fa-solid fa-filter" style="font-size: 10px"></i>
+        Filter:</span
+      >
+    </div>
+
+    <!-- PROGRESS BAR -->
+    <div style="max-width: 1400px; margin: 0 auto; padding: 0 20px">
+      <div class="progress-bar">
+        <div class="progress-fill" id="progressBar" style="width: 100%"></div>
+      </div>
+    </div>
+
+    <!-- MAIN -->
+    <div class="main-wrap">
+      <div class="result-count" id="resultCount"></div>
+      <div id="contentArea"></div>
+    </div>
+
+    <!-- TOAST -->
+    <div class="toast" id="toast">
+      <i class="fa-solid fa-check"></i> <span id="toastMsg">Copied!</span>
+    </div>
+
+    <script>
+      const words = [
+        // Greetings & Phrases
+        { w: "Hello", h: "Namaste / Hello", t: "phrase" },
+        { w: "Hi", h: "Hii / Namaste", t: "phrase" },
+        { w: "Goodbye", h: "Alvida", t: "phrase" },
+        { w: "Thanks", h: "Shukriya", t: "phrase" },
+        { w: "Please", h: "Kripaya", t: "phrase" },
+        { w: "Sorry", h: "Maafi", t: "phrase" },
+        { w: "Yes", h: "Haan", t: "phrase" },
+        { w: "No", h: "Nahi", t: "phrase" },
+        { w: "Maybe", h: "Shayad", t: "adv" },
+        { w: "Okay", h: "Theek hai", t: "phrase" },
+        { w: "Of course", h: "Bilkul", t: "phrase" },
+        { w: "Excuse me", h: "Maafi chahiye / Suniye", t: "phrase" },
+        { w: "I see", h: "Samajh gaya", t: "phrase" },
+        { w: "No problem", h: "Koi baat nahi", t: "phrase" },
+        { w: "Well done", h: "Shabash", t: "phrase" },
+        { w: "Good luck", h: "Shubhkaamnaayein", t: "phrase" },
+        { w: "Take care", h: "Apna khayal rakhna", t: "phrase" },
+        { w: "Never mind", h: "Chhod do", t: "phrase" },
+        { w: "By the way", h: "Waise", t: "phrase" },
+        { w: "In fact", h: "Asliyat mein", t: "phrase" },
+        { w: "For example", h: "Jaise ki", t: "phrase" },
+        { w: "In general", h: "Aam taur par", t: "phrase" },
+        { w: "At least", h: "Kam se kam", t: "phrase" },
+        { w: "Right away", h: "Abhi turant", t: "phrase" },
+        { w: "All the best", h: "Shubhkaamnaayein", t: "phrase" },
+        { w: "See you later", h: "Baad mein milte hain", t: "phrase" },
+        { w: "Have a nice day", h: "Achha din ho aapka", t: "phrase" },
+        { w: "You're welcome", h: "Koi baat nahi", t: "phrase" },
+        { w: "Little by little", h: "Dheere dheere", t: "phrase" },
+        { w: "As soon as", h: "Jaise hi", t: "phrase" },
+        // Prepositions / Connectors
+        { w: "In", h: "Mein", t: "phrase" },
+        { w: "On", h: "Par / Upar", t: "phrase" },
+        { w: "At", h: "Par / Mein", t: "phrase" },
+        { w: "For", h: "Ke liye", t: "phrase" },
+        { w: "With", h: "Ke saath", t: "phrase" },
+        { w: "Without", h: "Ke bina", t: "phrase" },
+        { w: "From", h: "Se", t: "phrase" },
+        { w: "To", h: "Ko", t: "phrase" },
+        { w: "About", h: "Ke baare mein", t: "phrase" },
+        { w: "Because", h: "Kyunki", t: "phrase" },
+        { w: "But", h: "Lekin", t: "phrase" },
+        { w: "And", h: "Aur", t: "phrase" },
+        { w: "Or", h: "Ya", t: "phrase" },
+        { w: "If", h: "Agar", t: "phrase" },
+        { w: "When", h: "Jab", t: "phrase" },
+        { w: "Where", h: "Kahan", t: "phrase" },
+        { w: "How", h: "Kaise", t: "phrase" },
+        { w: "Why", h: "Kyun", t: "phrase" },
+        { w: "Who", h: "Kaun", t: "phrase" },
+        { w: "What", h: "Kya", t: "phrase" },
+        // Nouns - People
+        { w: "Person", h: "Vyakti / Insaan", t: "noun" },
+        { w: "Man", h: "Aadmi", t: "noun" },
+        { w: "Woman", h: "Aurat", t: "noun" },
+        { w: "Child", h: "Bachcha", t: "noun" },
+        { w: "Boy", h: "Ladka", t: "noun" },
+        { w: "Girl", h: "Ladki", t: "noun" },
+        { w: "Friend", h: "Dost", t: "noun" },
+        { w: "Family", h: "Parivaar", t: "noun" },
+        { w: "Mother", h: "Maa", t: "noun" },
+        { w: "Father", h: "Pita", t: "noun" },
+        { w: "Brother", h: "Bhai", t: "noun" },
+        { w: "Sister", h: "Behen", t: "noun" },
+        { w: "Husband", h: "Pati", t: "noun" },
+        { w: "Wife", h: "Patni", t: "noun" },
+        { w: "Son", h: "Beta", t: "noun" },
+        { w: "Daughter", h: "Beti", t: "noun" },
+        { w: "Boss", h: "Boss / Malik", t: "noun" },
+        { w: "Colleague", h: "Sahkarmi", t: "noun" },
+        { w: "Neighbor", h: "Padosi", t: "noun" },
+        { w: "Stranger", h: "Anjaan vyakti", t: "noun" },
+        // Nouns - Places
+        { w: "Home", h: "Ghar", t: "noun" },
+        { w: "School", h: "Vidyalay / Skool", t: "noun" },
+        { w: "Office", h: "Karyalay / Aafis", t: "noun" },
+        { w: "Hospital", h: "Aspatal", t: "noun" },
+        { w: "Market", h: "Bazaar", t: "noun" },
+        { w: "Bank", h: "Bank", t: "noun" },
+        { w: "Restaurant", h: "Restoran / Dhaba", t: "noun" },
+        { w: "Hotel", h: "Hotel", t: "noun" },
+        { w: "Airport", h: "Hawai adda", t: "noun" },
+        { w: "Station", h: "Station", t: "noun" },
+        { w: "Shop", h: "Dukaan", t: "noun" },
+        { w: "Park", h: "Udyaan / Park", t: "noun" },
+        { w: "Road", h: "Sadak", t: "noun" },
+        { w: "City", h: "Shehar", t: "noun" },
+        { w: "Village", h: "Gaon", t: "noun" },
+        { w: "Country", h: "Desh", t: "noun" },
+        { w: "State", h: "Rajya", t: "noun" },
+        { w: "Street", h: "Gali", t: "noun" },
+        { w: "Building", h: "Imarat", t: "noun" },
+        { w: "Room", h: "Kamra", t: "noun" },
+        // Nouns - Things
+        { w: "Water", h: "Paani", t: "noun" },
+        { w: "Food", h: "Khaana", t: "noun" },
+        { w: "Money", h: "Paisa", t: "noun" },
+        { w: "Phone", h: "Phone / Mobile", t: "noun" },
+        { w: "Computer", h: "Computer", t: "noun" },
+        { w: "Book", h: "Kitab", t: "noun" },
+        { w: "Bag", h: "Bag / Thela", t: "noun" },
+        { w: "Car", h: "Gaadi", t: "noun" },
+        { w: "Bus", h: "Bus", t: "noun" },
+        { w: "Train", h: "Rail gaadi", t: "noun" },
+        { w: "Key", h: "Chaabi", t: "noun" },
+        { w: "Door", h: "Darwaza", t: "noun" },
+        { w: "Window", h: "Khidki", t: "noun" },
+        { w: "Table", h: "Mez", t: "noun" },
+        { w: "Chair", h: "Kursi", t: "noun" },
+        { w: "Clothes", h: "Kapde", t: "noun" },
+        { w: "Shoes", h: "Joote", t: "noun" },
+        { w: "Medicine", h: "Davaai", t: "noun" },
+        { w: "Letter", h: "Patr / Chithi", t: "noun" },
+        { w: "Paper", h: "Kaagaz", t: "noun" },
+        // Verbs - Core
+        { w: "Go", h: "Jaana", t: "verb" },
+        { w: "Come", h: "Aana", t: "verb" },
+        { w: "See", h: "Dekhna", t: "verb" },
+        { w: "Hear", h: "Sunna", t: "verb" },
+        { w: "Eat", h: "Khaana", t: "verb" },
+        { w: "Drink", h: "Peena", t: "verb" },
+        { w: "Sleep", h: "Sona", t: "verb" },
+        { w: "Wake up", h: "Uthna", t: "verb" },
+        { w: "Work", h: "Kaam karna", t: "verb" },
+        { w: "Study", h: "Padhna", t: "verb" },
+        { w: "Read", h: "Padhna", t: "verb" },
+        { w: "Write", h: "Likhna", t: "verb" },
+        { w: "Speak", h: "Bolna", t: "verb" },
+        { w: "Listen", h: "Sunna", t: "verb" },
+        { w: "Think", h: "Sochna", t: "verb" },
+        { w: "Know", h: "Jaanna", t: "verb" },
+        { w: "Want", h: "Chahna", t: "verb" },
+        { w: "Need", h: "Zaroorat hona", t: "verb" },
+        { w: "Have", h: "Rakhna / Paas hona", t: "verb" },
+        { w: "Give", h: "Dena", t: "verb" },
+        { w: "Take", h: "Lena", t: "verb" },
+        { w: "Buy", h: "Khareedna", t: "verb" },
+        { w: "Sell", h: "Bechna", t: "verb" },
+        { w: "Pay", h: "Bhugtaan karna", t: "verb" },
+        { w: "Ask", h: "Poochna", t: "verb" },
+        { w: "Answer", h: "Jawaab dena", t: "verb" },
+        { w: "Help", h: "Madad karna", t: "verb" },
+        { w: "Wait", h: "Intezaar karna", t: "verb" },
+        { w: "Start", h: "Shuru karna", t: "verb" },
+        { w: "Stop", h: "Rokna / Band karna", t: "verb" },
+        { w: "Open", h: "Kholna", t: "verb" },
+        { w: "Close", h: "Band karna", t: "verb" },
+        { w: "Call", h: "Phone karna", t: "verb" },
+        { w: "Meet", h: "Milna", t: "verb" },
+        { w: "Try", h: "Koshish karna", t: "verb" },
+        { w: "Learn", h: "Seekhna", t: "verb" },
+        { w: "Teach", h: "Padhana", t: "verb" },
+        { w: "Make", h: "Banana", t: "verb" },
+        { w: "Use", h: "Istemal karna", t: "verb" },
+        { w: "Find", h: "Dhundhna", t: "verb" },
+        { w: "Lose", h: "Khona", t: "verb" },
+        { w: "Win", h: "Jeetna", t: "verb" },
+        { w: "Play", h: "Khelna", t: "verb" },
+        { w: "Run", h: "Daudna", t: "verb" },
+        { w: "Walk", h: "Chalna", t: "verb" },
+        { w: "Sit", h: "Baithna", t: "verb" },
+        { w: "Stand", h: "Khada hona", t: "verb" },
+        { w: "Move", h: "Hilna / Chale jaana", t: "verb" },
+        { w: "Put", h: "Rakhna", t: "verb" },
+        { w: "Keep", h: "Rakhna", t: "verb" },
+        { w: "Show", h: "Dikhana", t: "verb" },
+        { w: "Tell", h: "Batana", t: "verb" },
+        { w: "Say", h: "Kehna", t: "verb" },
+        { w: "Send", h: "Bhejna", t: "verb" },
+        { w: "Receive", h: "Paana", t: "verb" },
+        { w: "Visit", h: "Milne jaana", t: "verb" },
+        { w: "Travel", h: "Safar karna", t: "verb" },
+        { w: "Return", h: "Wapas aana", t: "verb" },
+        { w: "Change", h: "Badalna", t: "verb" },
+        { w: "Check", h: "Jaanchna", t: "verb" },
+        { w: "Understand", h: "Samajhna", t: "verb" },
+        { w: "Remember", h: "Yaad rakhna", t: "verb" },
+        { w: "Forget", h: "Bhoolna", t: "verb" },
+        { w: "Believe", h: "Vishwaas karna", t: "verb" },
+        { w: "Agree", h: "Razi hona", t: "verb" },
+        { w: "Disagree", h: "Asahmati", t: "verb" },
+        { w: "Decide", h: "Faisla karna", t: "verb" },
+        { w: "Choose", h: "Chunna", t: "verb" },
+        { w: "Plan", h: "Yojana banana", t: "verb" },
+        { w: "Prepare", h: "Tayyari karna", t: "verb" },
+        { w: "Finish", h: "Khatam karna", t: "verb" },
+        { w: "Continue", h: "Jaari rakhna", t: "verb" },
+        { w: "Explain", h: "Samjhaana", t: "verb" },
+        { w: "Describe", h: "Bataana", t: "verb" },
+        { w: "Discuss", h: "Bahas karna", t: "verb" },
+        { w: "Suggest", h: "Sujhaav dena", t: "verb" },
+        { w: "Recommend", h: "Sifarish karna", t: "verb" },
+        { w: "Offer", h: "Peshkash karna", t: "verb" },
+        { w: "Accept", h: "Sweekaar karna", t: "verb" },
+        { w: "Refuse", h: "Mana karna", t: "verb" },
+        { w: "Clean", h: "Saaf karna", t: "verb" },
+        { w: "Cook", h: "Khaana banana", t: "verb" },
+        { w: "Wash", h: "Dhoona", t: "verb" },
+        { w: "Fix", h: "Theek karna", t: "verb" },
+        { w: "Build", h: "Banana", t: "verb" },
+        { w: "Break", h: "Todna", t: "verb" },
+        { w: "Cut", h: "Kaatna", t: "verb" },
+        { w: "Fill", h: "Bharna", t: "verb" },
+        { w: "Pour", h: "Dalna", t: "verb" },
+        { w: "Press", h: "Dabaana", t: "verb" },
+        { w: "Pull", h: "Kheenchna", t: "verb" },
+        { w: "Push", h: "Dhakkelna", t: "verb" },
+        { w: "Carry", h: "Uthana", t: "verb" },
+        { w: "Drop", h: "Girna", t: "verb" },
+        { w: "Catch", h: "Pakadna", t: "verb" },
+        { w: "Throw", h: "Phenkna", t: "verb" },
+        { w: "Hit", h: "Marna", t: "verb" },
+        { w: "Touch", h: "Chhoona", t: "verb" },
+        { w: "Hold", h: "Thaamna", t: "verb" },
+        { w: "Lift", h: "Uthana", t: "verb" },
+        { w: "Pass", h: "Paas hona / Dena", t: "verb" },
+        { w: "Fail", h: "Fail hona", t: "verb" },
+        { w: "Drive", h: "Chalaana", t: "verb" },
+        { w: "Park", h: "Khadi karna", t: "verb" },
+        { w: "Book", h: "Buk karna", t: "verb" },
+        { w: "Order", h: "Order karna", t: "verb" },
+        { w: "Download", h: "Download karna", t: "verb" },
+        { w: "Upload", h: "Upload karna", t: "verb" },
+        { w: "Save", h: "Bachana / Save karna", t: "verb" },
+        { w: "Delete", h: "Mitaana", t: "verb" },
+        // Adjectives
+        { w: "Good", h: "Achha", t: "adj" },
+        { w: "Bad", h: "Bura", t: "adj" },
+        { w: "Big", h: "Bada", t: "adj" },
+        { w: "Small", h: "Chhota", t: "adj" },
+        { w: "New", h: "Naya", t: "adj" },
+        { w: "Old", h: "Purana", t: "adj" },
+        { w: "Fast", h: "Tez", t: "adj" },
+        { w: "Slow", h: "Dheema", t: "adj" },
+        { w: "Easy", h: "Aasaan", t: "adj" },
+        { w: "Difficult", h: "Mushkil", t: "adj" },
+        { w: "Hot", h: "Garam", t: "adj" },
+        { w: "Cold", h: "Thanda", t: "adj" },
+        { w: "Happy", h: "Khush", t: "adj" },
+        { w: "Sad", h: "Udaas", t: "adj" },
+        { w: "Angry", h: "Naraaz / Gusse mein", t: "adj" },
+        { w: "Tired", h: "Thaka hua", t: "adj" },
+        { w: "Busy", h: "Vyast", t: "adj" },
+        { w: "Free", h: "Khali / Muft", t: "adj" },
+        { w: "Important", h: "Zaroori", t: "adj" },
+        { w: "Ready", h: "Tayyar", t: "adj" },
+        { w: "Right", h: "Sahi", t: "adj" },
+        { w: "Wrong", h: "Galat", t: "adj" },
+        { w: "Long", h: "Lamba", t: "adj" },
+        { w: "Short", h: "Chhota", t: "adj" },
+        { w: "Full", h: "Bhara hua", t: "adj" },
+        { w: "Empty", h: "Khaali", t: "adj" },
+        { w: "Clean", h: "Saaf", t: "adj" },
+        { w: "Dirty", h: "Gandha", t: "adj" },
+        { w: "Safe", h: "Surakshit", t: "adj" },
+        { w: "Dangerous", h: "Khatarnaak", t: "adj" },
+        { w: "Near", h: "Paas", t: "adj" },
+        { w: "Far", h: "Door", t: "adj" },
+        { w: "Strong", h: "Mazboot", t: "adj" },
+        { w: "Weak", h: "Kamzor", t: "adj" },
+        { w: "Sick", h: "Beemaar", t: "adj" },
+        { w: "Healthy", h: "Tandrust", t: "adj" },
+        { w: "Cheap", h: "Sasta", t: "adj" },
+        { w: "Expensive", h: "Mehnga", t: "adj" },
+        { w: "Beautiful", h: "Sundar", t: "adj" },
+        { w: "Ugly", h: "Bhaddaa", t: "adj" },
+        { w: "Interesting", h: "Dilchasp", t: "adj" },
+        { w: "Boring", h: "Ukta dene wala", t: "adj" },
+        { w: "Funny", h: "Hansi wala", t: "adj" },
+        { w: "Serious", h: "Gambheer", t: "adj" },
+        { w: "Polite", h: "Vinamra", t: "adj" },
+        { w: "Rude", h: "Badtameez", t: "adj" },
+        { w: "Smart", h: "Hoshiyaar", t: "adj" },
+        { w: "Rich", h: "Ameer", t: "adj" },
+        { w: "Poor", h: "Gareeb", t: "adj" },
+        { w: "Young", h: "Jawan / Chhota", t: "adj" },
+        { w: "Tall", h: "Lamba", t: "adj" },
+        { w: "Thick", h: "Mota", t: "adj" },
+        { w: "Thin", h: "Patla", t: "adj" },
+        { w: "Quiet", h: "Shaant", t: "adj" },
+        { w: "Loud", h: "Shor macha ne wala", t: "adj" },
+        { w: "Much", h: "Zyada", t: "adj" },
+        { w: "Many", h: "Bahut saare", t: "adj" },
+        { w: "Few", h: "Kuch", t: "adj" },
+        { w: "Some", h: "Kuch", t: "adj" },
+        { w: "All", h: "Sab", t: "adj" },
+        { w: "None", h: "Koi nahi", t: "adj" },
+        { w: "More", h: "Aur zyada", t: "adj" },
+        { w: "Less", h: "Kam", t: "adj" },
+        { w: "Enough", h: "Kaafi", t: "adj" },
+        { w: "Both", h: "Dono", t: "adj" },
+        { w: "Each", h: "Har ek", t: "adj" },
+        { w: "Every", h: "Har", t: "adj" },
+        { w: "Other", h: "Doosra", t: "adj" },
+        { w: "Same", h: "Waisa hi", t: "adj" },
+        { w: "Different", h: "Alag", t: "adj" },
+        { w: "Next", h: "Agla", t: "adj" },
+        { w: "Last", h: "Peechla / Aakhri", t: "adj" },
+        { w: "First", h: "Pehla", t: "adj" },
+        { w: "Second", h: "Doosra", t: "adj" },
+        { w: "Half", h: "Aadha", t: "adj" },
+        { w: "Double", h: "Dugna", t: "adj" },
+        { w: "Proud", h: "Garv", t: "adj" },
+        { w: "Nervous", h: "Ghabraaya hua", t: "adj" },
+        { w: "Excited", h: "Utsaahit", t: "adj" },
+        { w: "Confused", h: "Bharmaaya hua", t: "adj" },
+        { w: "Relieved", h: "Sukoon mein", t: "adj" },
+        { w: "Disappointed", h: "Niraash", t: "adj" },
+        { w: "Grateful", h: "Aabhaari", t: "adj" },
+        { w: "Jealous", h: "Eershyaalu", t: "adj" },
+        { w: "Lonely", h: "Akela", t: "adj" },
+        { w: "Peaceful", h: "Shaantipurna", t: "adj" },
+        { w: "Correct", h: "Sahi", t: "adj" },
+        { w: "Perfect", h: "Bilkul sahi", t: "adj" },
+        { w: "Free", h: "Muft", t: "adj" },
+        { w: "Late", h: "Deri se", t: "adj" },
+        { w: "Early", h: "Jaldi", t: "adj" },
+        { w: "Too much", h: "Zyada ho gaya", t: "adj" },
+        { w: "Bored", h: "Uktaaya hua", t: "adj" },
+        { w: "Scared", h: "Dara hua", t: "adj" },
+        { w: "Surprised", h: "Hairan", t: "adj" },
+        { w: "Worried", h: "Chintit", t: "adj" },
+        { w: "Stressed", h: "Tanaavgrast", t: "adj" },
+        { w: "Special", h: "Khaas", t: "adj" },
+        { w: "Common", h: "Aam", t: "adj" },
+        { w: "Possible", h: "Mumkin", t: "adj" },
+        // Adverbs / Time words
+        { w: "Today", h: "Aaj", t: "adv" },
+        { w: "Tomorrow", h: "Kal (aane wala)", t: "adv" },
+        { w: "Yesterday", h: "Kal (gaya hua)", t: "adv" },
+        { w: "Now", h: "Abhi", t: "adv" },
+        { w: "Later", h: "Baad mein", t: "adv" },
+        { w: "Soon", h: "Jald hi", t: "adv" },
+        { w: "Always", h: "Hamesha", t: "adv" },
+        { w: "Never", h: "Kabhi nahi", t: "adv" },
+        { w: "Sometimes", h: "Kabhi kabhi", t: "adv" },
+        { w: "Often", h: "Aksar", t: "adv" },
+        { w: "Morning", h: "Subah", t: "adv" },
+        { w: "Afternoon", h: "Dopahar", t: "adv" },
+        { w: "Evening", h: "Shaam", t: "adv" },
+        { w: "Night", h: "Raat", t: "adv" },
+        { w: "Week", h: "Hafta", t: "adv" },
+        { w: "Month", h: "Maheena", t: "adv" },
+        { w: "Year", h: "Saal", t: "adv" },
+        { w: "Hour", h: "Ghanta", t: "adv" },
+        { w: "Minute", h: "Minute", t: "adv" },
+        { w: "Second", h: "Second", t: "adv" },
+        { w: "Actually", h: "Asliyat mein", t: "adv" },
+        { w: "Really", h: "Sacchi mein", t: "adv" },
+        { w: "Exactly", h: "Bilkul theek", t: "adv" },
+        { w: "Almost", h: "Lagbhag", t: "adv" },
+        { w: "Already", h: "Pehle se", t: "adv" },
+        { w: "Still", h: "Abhi bhi", t: "adv" },
+        { w: "Just", h: "Sirf", t: "adv" },
+        { w: "Only", h: "Sirf", t: "adv" },
+        { w: "Even", h: "Bhi", t: "adv" },
+        { w: "Also", h: "Bhi", t: "adv" },
+        { w: "Together", h: "Saath mein", t: "adv" },
+        { w: "Alone", h: "Akele", t: "adv" },
+        { w: "Carefully", h: "Saavdhani se", t: "adv" },
+        { w: "Quickly", h: "Jaldi se", t: "adv" },
+        { w: "Slowly", h: "Dheere se", t: "adv" },
+        { w: "Clearly", h: "Saaf taur par", t: "adv" },
+        { w: "Easily", h: "Aasaani se", t: "adv" },
+        { w: "Directly", h: "Seedha", t: "adv" },
+        { w: "Probably", h: "Shayad", t: "adv" },
+        { w: "Definitely", h: "Zaroor", t: "adv" },
+        { w: "Straight", h: "Seedha", t: "adv" },
+        { w: "Left", h: "Baayein", t: "adv" },
+        { w: "Right", h: "Daayein", t: "adv" },
+        { w: "Up", h: "Upar", t: "adv" },
+        { w: "Down", h: "Neeche", t: "adv" },
+        { w: "Inside", h: "Andar", t: "adv" },
+        { w: "Outside", h: "Bahar", t: "adv" },
+        { w: "Here", h: "Yahan", t: "adv" },
+        { w: "There", h: "Wahan", t: "adv" },
+        { w: "Everywhere", h: "Har jagah", t: "adv" },
+        // Nouns - Work/Money/Life
+        { w: "Problem", h: "Samasya", t: "noun" },
+        { w: "Solution", h: "Hal", t: "noun" },
+        { w: "Question", h: "Sawaal", t: "noun" },
+        { w: "Idea", h: "Vichaar", t: "noun" },
+        { w: "Information", h: "Jankari", t: "noun" },
+        { w: "News", h: "Khabar", t: "noun" },
+        { w: "Weather", h: "Mausam", t: "noun" },
+        { w: "Price", h: "Daam / Keemat", t: "noun" },
+        { w: "Number", h: "Sankhya", t: "noun" },
+        { w: "Name", h: "Naam", t: "noun" },
+        { w: "Address", h: "Pata", t: "noun" },
+        { w: "Meeting", h: "Baithak", t: "noun" },
+        { w: "Job", h: "Naukri", t: "noun" },
+        { w: "Salary", h: "Tankhwah", t: "noun" },
+        { w: "Holiday", h: "Chutti", t: "noun" },
+        { w: "Birthday", h: "Janamdin", t: "noun" },
+        { w: "Gift", h: "Tohfa / Uphaar", t: "noun" },
+        { w: "Message", h: "Sandesh", t: "noun" },
+        { w: "Deadline", h: "Antim tithi", t: "noun" },
+        { w: "Project", h: "Pariyojana", t: "noun" },
+        { w: "Report", h: "Prativedan", t: "noun" },
+        { w: "Email", h: "Email", t: "noun" },
+        { w: "Password", h: "Password", t: "noun" },
+        { w: "Interview", h: "Saakshaatkaar", t: "noun" },
+        { w: "Application", h: "Avedan", t: "noun" },
+        { w: "Resume", h: "Resume", t: "noun" },
+        { w: "Promotion", h: "Tarakki", t: "noun" },
+        { w: "Training", h: "Prashikshan", t: "noun" },
+        { w: "Experience", h: "Anubhav", t: "noun" },
+        { w: "Skill", h: "Hunar", t: "noun" },
+        { w: "Team", h: "Toli", t: "noun" },
+        { w: "Target", h: "Lakshya", t: "noun" },
+        { w: "Budget", h: "Budget", t: "noun" },
+        { w: "Client", h: "Grahak", t: "noun" },
+        { w: "Contract", h: "Anubandh", t: "noun" },
+        { w: "Signature", h: "Hastaakshar", t: "noun" },
+        { w: "Permission", h: "Anumati", t: "noun" },
+        { w: "Electricity", h: "Bijli", t: "noun" },
+        { w: "Gas", h: "Gas", t: "noun" },
+        { w: "Internet", h: "Internet", t: "noun" },
+        { w: "Battery", h: "Battery", t: "noun" },
+        { w: "Bill", h: "Bill", t: "noun" },
+        { w: "Rent", h: "Kiraya", t: "noun" },
+        { w: "Loan", h: "Karz", t: "noun" },
+        { w: "Tax", h: "Tax", t: "noun" },
+        { w: "Insurance", h: "Beema", t: "noun" },
+        { w: "Receipt", h: "Raseed", t: "noun" },
+        { w: "Cash", h: "Nakd paisa", t: "noun" },
+        { w: "Card", h: "Card", t: "noun" },
+        { w: "ATM", h: "ATM", t: "noun" },
+        // Health
+        { w: "Doctor", h: "Doctor", t: "noun" },
+        { w: "Nurse", h: "Nurse", t: "noun" },
+        { w: "Pain", h: "Dard", t: "noun" },
+        { w: "Fever", h: "Bukhar", t: "noun" },
+        { w: "Cough", h: "Khaansi", t: "noun" },
+        { w: "Cold", h: "Zukaam", t: "noun" },
+        { w: "Headache", h: "Sirdard", t: "noun" },
+        { w: "Blood", h: "Khoon", t: "noun" },
+        { w: "Prescription", h: "Nuskha", t: "noun" },
+        { w: "Injection", h: "Tika", t: "noun" },
+        { w: "Test", h: "Jaanch", t: "noun" },
+        { w: "Appointment", h: "Niyukti", t: "noun" },
+        { w: "Emergency", h: "Achaanak sankat", t: "noun" },
+        { w: "Ambulance", h: "Ambulance", t: "noun" },
+        { w: "Surgery", h: "Aupration", t: "noun" },
+        { w: "Recovery", h: "Swastha hona", t: "noun" },
+        { w: "Allergy", h: "Allergy", t: "noun" },
+        { w: "Diabetes", h: "Sugar", t: "noun" },
+        { w: "Stomach ache", h: "Pet dard", t: "noun" },
+        { w: "Pressure", h: "Blood pressure", t: "noun" },
+        // Travel
+        { w: "Ticket", h: "Tikat", t: "noun" },
+        { w: "Passport", h: "Passport", t: "noun" },
+        { w: "Visa", h: "Visa", t: "noun" },
+        { w: "Luggage", h: "Samaan", t: "noun" },
+        { w: "Platform", h: "Platform", t: "noun" },
+        { w: "Departure", h: "Rawaangi", t: "noun" },
+        { w: "Arrival", h: "Pahunch", t: "noun" },
+        { w: "Delay", h: "Deri", t: "noun" },
+        { w: "Booking", h: "Bhugataan", t: "noun" },
+        { w: "Seat", h: "Seat", t: "noun" },
+        { w: "Flight", h: "Udan", t: "noun" },
+        { w: "Map", h: "Naksha", t: "noun" },
+        { w: "Direction", h: "Disha", t: "noun" },
+        { w: "Shortcut", h: "Chhota rasta", t: "noun" },
+        { w: "Destination", h: "Manzil", t: "noun" },
+        { w: "Journey", h: "Safar", t: "noun" },
+        { w: "Traffic", h: "Traffic", t: "noun" },
+        { w: "Petrol", h: "Petrol", t: "noun" },
+        { w: "Parking", h: "Parking", t: "noun" },
+        { w: "Route", h: "Rasta", t: "noun" },
+        // Shopping
+        { w: "Size", h: "Nap", t: "noun" },
+        { w: "Color", h: "Rang", t: "noun" },
+        { w: "Quality", h: "Gunwatta", t: "noun" },
+        { w: "Brand", h: "Brand", t: "noun" },
+        { w: "Discount", h: "Chhoot", t: "noun" },
+        { w: "Offer", h: "Peshkash", t: "noun" },
+        { w: "Delivery", h: "Dalwana", t: "noun" },
+        { w: "Return", h: "Wapas karna", t: "noun" },
+        { w: "Exchange", h: "Badalna", t: "noun" },
+        { w: "Warranty", h: "Guarantee", t: "noun" },
+        { w: "Damage", h: "Nuksan", t: "noun" },
+        { w: "Complaint", h: "Shikaayat", t: "noun" },
+        { w: "Refund", h: "Paise wapas", t: "noun" },
+        { w: "Change", h: "Baki paisa", t: "noun" },
+        { w: "Total", h: "Kul", t: "noun" },
+        { w: "Milk", h: "Doodh", t: "noun" },
+        { w: "Rice", h: "Chawal", t: "noun" },
+        { w: "Bread", h: "Double roti / Roti", t: "noun" },
+        { w: "Vegetable", h: "Sabzi", t: "noun" },
+        { w: "Fruit", h: "Phal", t: "noun" },
+        { w: "Tea", h: "Chai", t: "noun" },
+        { w: "Coffee", h: "Coffee", t: "noun" },
+        { w: "Sugar", h: "Cheeni", t: "noun" },
+        { w: "Salt", h: "Namak", t: "noun" },
+        { w: "Oil", h: "Tel", t: "noun" },
+        // Education
+        { w: "Class", h: "Class", t: "noun" },
+        { w: "Teacher", h: "Adhyapak", t: "noun" },
+        { w: "Student", h: "Vidyaarthi", t: "noun" },
+        { w: "Exam", h: "Pariksha", t: "noun" },
+        { w: "Result", h: "Parinam", t: "noun" },
+        { w: "Mark", h: "Ank", t: "noun" },
+        { w: "Grade", h: "Shreni", t: "noun" },
+        { w: "Homework", h: "Grihkarya", t: "noun" },
+        { w: "Lesson", h: "Path", t: "noun" },
+        { w: "Chapter", h: "Adhyaay", t: "noun" },
+        { w: "Dictionary", h: "Shabdkosh", t: "noun" },
+        { w: "Grammar", h: "Vyakaran", t: "noun" },
+        { w: "Spelling", h: "Hejaabandi", t: "noun" },
+        { w: "Practice", h: "Abhyaas", t: "noun" },
+        { w: "Mistake", h: "Galti", t: "noun" },
+        { w: "Hundred", h: "Sau", t: "noun" },
+        { w: "Thousand", h: "Hazaar", t: "noun" },
+        { w: "Average", h: "Aushat", t: "noun" },
+        { w: "Class", h: "Kaksha", t: "noun" },
+        { w: "College", h: "Mahavidyalay", t: "noun" },
+        // Emotions
+        { w: "Love", h: "Pyaar", t: "noun" },
+        { w: "Hate", h: "Nafrat", t: "noun" },
+        { w: "Fear", h: "Dar", t: "noun" },
+        { w: "Hope", h: "Ummeed", t: "noun" },
+        { w: "Trust", h: "Bharosa", t: "noun" },
+        { w: "Doubt", h: "Shak", t: "noun" },
+        { w: "Surprise", h: "Hairat", t: "noun" },
+        { w: "Worry", h: "Chinta", t: "noun" },
+        { w: "Stress", h: "Tanav", t: "noun" },
+        { w: "Anger", h: "Gussa", t: "noun" },
+      ];
+
+      const catColors = {
+        greet: {
+          bg: "rgba(78,205,196,0.15)",
+          text: "#4ecdc4",
+          label: "Greetings",
+          icon: "fa-hands",
+        },
+        daily: {
+          bg: "rgba(124,106,255,0.15)",
+          text: "#7c6aff",
+          label: "Daily Life",
+          icon: "fa-sun",
+        },
+        work: {
+          bg: "rgba(255,217,61,0.15)",
+          text: "#ffd93d",
+          label: "Work",
+          icon: "fa-briefcase",
+        },
+        shop: {
+          bg: "rgba(255,107,107,0.15)",
+          text: "#ff6b6b",
+          label: "Shopping",
+          icon: "fa-bag-shopping",
+        },
+        feel: {
+          bg: "rgba(255,167,61,0.15)",
+          text: "#ff9a3c",
+          label: "Feelings",
+          icon: "fa-heart",
+        },
+        travel: {
+          bg: "rgba(130,200,255,0.15)",
+          text: "#82c8ff",
+          label: "Travel",
+          icon: "fa-plane",
+        },
+        food: {
+          bg: "rgba(180,255,130,0.15)",
+          text: "#7ecb52",
+          label: "Food",
+          icon: "fa-utensils",
+        },
+        ask: {
+          bg: "rgba(200,130,255,0.15)",
+          text: "#c882ff",
+          label: "Questions",
+          icon: "fa-circle-question",
+        },
+        time: {
+          bg: "rgba(255,200,80,0.15)",
+          text: "#ffc850",
+          label: "Time",
+          icon: "fa-clock",
+        },
+      };
+
+      const sentences = [
+        {
+          e: "Good morning! How are you?",
+          h: "Subah ki namasteji! Aap kaise hain?",
+          c: "greet",
+        },
+        {
+          e: "Good afternoon, how is your day going?",
+          h: "Namasteji, aapka din kaisa ja raha hai?",
+          c: "greet",
+        },
+        {
+          e: "Good evening! Nice to meet you.",
+          h: "Shaam ki namasteji! Aapse milke khushi hui.",
+          c: "greet",
+        },
+        {
+          e: "How have you been lately?",
+          h: "Aap haal mein kaisi/kaise hain?",
+          c: "greet",
+        },
+        {
+          e: "I'm doing well, thank you.",
+          h: "Main theek hoon, shukriya.",
+          c: "greet",
+        },
+        {
+          e: "It was nice meeting you.",
+          h: "Aapse milna achha laga.",
+          c: "greet",
+        },
+        { e: "See you tomorrow!", h: "Kal milenge!", c: "greet" },
+        {
+          e: "Take care of yourself.",
+          h: "Apna khayal rakhiyega.",
+          c: "greet",
+        },
+        { e: "Have a great day!", h: "Achha din ho aapka!", c: "greet" },
+        {
+          e: "Good night, sleep well.",
+          h: "Shubhratri, achhi neend aaye.",
+          c: "greet",
+        },
+        {
+          e: "How was your weekend?",
+          h: "Aapka weekend kaisa raha?",
+          c: "greet",
+        },
+        { e: "Long time no see!", h: "Bahut dino baad mile!", c: "greet" },
+        {
+          e: "What have you been up to?",
+          h: "Aap kya kar rahe the?",
+          c: "greet",
+        },
+        {
+          e: "I'm glad to see you again.",
+          h: "Aapko dobara dekhke khushi hui.",
+          c: "greet",
+        },
+        {
+          e: "Please give my regards to your family.",
+          h: "Apne parivaar ko mera salaam kehna.",
+          c: "greet",
+        },
+        {
+          e: "Welcome! Please come in.",
+          h: "Swaagat hai! Andar aaeye.",
+          c: "greet",
+        },
+        {
+          e: "How is your family?",
+          h: "Aapka parivaar kaisa hai?",
+          c: "greet",
+        },
+        {
+          e: "I hope you are doing well.",
+          h: "Ummeed hai aap theek hain.",
+          c: "greet",
+        },
+        {
+          e: "Sorry, I didn't recognize you at first.",
+          h: "Maafi, pehle main aapko pehchaan nahi saka.",
+          c: "greet",
+        },
+        {
+          e: "Excuse me, do I know you?",
+          h: "Maaf kijiye, kya main aapko jaanta hoon?",
+          c: "greet",
+        },
+        {
+          e: "I wake up at 6 o'clock every morning.",
+          h: "Main har subah 6 baje uthta hoon.",
+          c: "daily",
+        },
+        {
+          e: "I brush my teeth and take a shower.",
+          h: "Main daant saaf karta hoon aur nahaata hoon.",
+          c: "daily",
+        },
+        {
+          e: "What do you usually have for breakfast?",
+          h: "Aap aam taur par naashte mein kya khaate hain?",
+          c: "daily",
+        },
+        {
+          e: "I leave for work at 8:30 am.",
+          h: "Main 8:30 baje kaam par jaata hoon.",
+          c: "daily",
+        },
+        {
+          e: "The traffic was very heavy today.",
+          h: "Aaj traffic bahut zyada tha.",
+          c: "daily",
+        },
+        {
+          e: "I had lunch with my colleagues.",
+          h: "Maine apne sahkarmion ke saath dopahar ka khaana khaaya.",
+          c: "daily",
+        },
+        {
+          e: "I came home late from work today.",
+          h: "Main aaj kaam se deri se ghar aaya.",
+          c: "daily",
+        },
+        {
+          e: "I cooked dinner for my family.",
+          h: "Maine apne parivaar ke liye raat ka khaana banaya.",
+          c: "daily",
+        },
+        {
+          e: "I watched TV for an hour before sleeping.",
+          h: "Sone se pehle maine ek ghante TV dekhi.",
+          c: "daily",
+        },
+        {
+          e: "I go to bed by 10:30 pm.",
+          h: "Main 10:30 baje tak sone chala jaata hoon.",
+          c: "daily",
+        },
+        {
+          e: "Can you pass me the water bottle please?",
+          h: "Kya aap mujhe paani ki bottle denge?",
+          c: "daily",
+        },
+        {
+          e: "The electricity went out last night.",
+          h: "Kal raat bijli chali gayi thi.",
+          c: "daily",
+        },
+        {
+          e: "Please turn off the fan.",
+          h: "Kripaya pankha band kar dijiye.",
+          c: "daily",
+        },
+        {
+          e: "The internet is not working today.",
+          h: "Aaj internet kaam nahi kar raha.",
+          c: "daily",
+        },
+        {
+          e: "My phone battery is very low.",
+          h: "Mere phone ki battery bahut kam hai.",
+          c: "daily",
+        },
+        {
+          e: "Can I borrow your charger?",
+          h: "Kya main aapka charger le sakta hoon?",
+          c: "daily",
+        },
+        {
+          e: "I need to pay the electricity bill today.",
+          h: "Mujhe aaj bijli ka bill bharna hai.",
+          c: "daily",
+        },
+        {
+          e: "Please keep the door closed.",
+          h: "Kripaya darwaza band rakhiyega.",
+          c: "daily",
+        },
+        { e: "The water is too hot.", h: "Paani bahut garam hai.", c: "daily" },
+        {
+          e: "I need to go to the market.",
+          h: "Mujhe bazaar jaana hai.",
+          c: "daily",
+        },
+        {
+          e: "I am not feeling well today.",
+          h: "Main aaj theek feel nahi kar raha.",
+          c: "daily",
+        },
+        {
+          e: "Where is the nearest pharmacy?",
+          h: "Sabse paas ki davaai ki dukaan kahan hai?",
+          c: "daily",
+        },
+        {
+          e: "I have forgotten my password.",
+          h: "Mera password bhool gaya.",
+          c: "daily",
+        },
+        {
+          e: "My phone is not working.",
+          h: "Mera phone kaam nahi kar raha.",
+          c: "daily",
+        },
+        {
+          e: "Can you fix this for me?",
+          h: "Kya aap mera yeh theek kar sakte hain?",
+          c: "daily",
+        },
+        {
+          e: "I will be there on time.",
+          h: "Main samay par aa jaaunga.",
+          c: "daily",
+        },
+        {
+          e: "I am running late today.",
+          h: "Main aaj late ho raha hoon.",
+          c: "daily",
+        },
+        { e: "Please wait for me.", h: "Mera intezaar karein.", c: "daily" },
+        { e: "I am on my way.", h: "Main aa raha hoon.", c: "daily" },
+        {
+          e: "I need to talk to you about something.",
+          h: "Mujhe aapko kuch zaroori baat karni hai.",
+          c: "daily",
+        },
+        {
+          e: "Do you have a moment?",
+          h: "Kya aapke paas ek minute hai?",
+          c: "daily",
+        },
+        {
+          e: "Can I ask you a question?",
+          h: "Kya main aapse ek sawaal poochh sakta hoon?",
+          c: "daily",
+        },
+        {
+          e: "I have a small request.",
+          h: "Meri ek chhoti si request hai.",
+          c: "daily",
+        },
+        {
+          e: "Is there anything I can do for you?",
+          h: "Kya main kuch aapke liye kar sakta hoon?",
+          c: "daily",
+        },
+        {
+          e: "Please let me know if you need anything.",
+          h: "Agar kuch chahiye to bataana.",
+          c: "daily",
+        },
+        {
+          e: "This is very helpful.",
+          h: "Yeh bahut kaam ki baat hai.",
+          c: "daily",
+        },
+        { e: "I am new here.", h: "Main yahan naya hoon.", c: "daily" },
+        {
+          e: "I have been learning English for 6 months.",
+          h: "Main 6 mahino se angrezi seekh raha hoon.",
+          c: "daily",
+        },
+        {
+          e: "My English is still improving.",
+          h: "Meri angrezi abhi aur achhi ho rahi hai.",
+          c: "daily",
+        },
+        {
+          e: "I read English newspapers every day.",
+          h: "Main roz angrezi akhbaar padhta hoon.",
+          c: "daily",
+        },
+        {
+          e: "I want to speak confidently in English.",
+          h: "Main angrezi mein confidentally bolna chahta hoon.",
+          c: "daily",
+        },
+        {
+          e: "Practice makes perfect.",
+          h: "Abhyaas se aadmi nippun hota hai.",
+          c: "daily",
+        },
+        {
+          e: "Don't be afraid to make mistakes.",
+          h: "Galtiyon se daro mat.",
+          c: "daily",
+        },
+        { e: "We need to leave now.", h: "Hume abhi jaana hoga.", c: "daily" },
+        { e: "Please hurry up.", h: "Jaldi karein please.", c: "daily" },
+        { e: "I'm almost ready.", h: "Main lagbhag tayyar hoon.", c: "daily" },
+        {
+          e: "Can you lock the door?",
+          h: "Kya aap darwaza band kar denge?",
+          c: "daily",
+        },
+        {
+          e: "I left my keys inside.",
+          h: "Main andar hi chaabi bhool gaya.",
+          c: "daily",
+        },
+        {
+          e: "I need to make a phone call.",
+          h: "Mujhe phone karna hai.",
+          c: "daily",
+        },
+        {
+          e: "My network is weak here.",
+          h: "Yahan network kamzor hai.",
+          c: "daily",
+        },
+        {
+          e: "Can I use your wifi?",
+          h: "Kya main aapka wifi use kar sakta hoon?",
+          c: "daily",
+        },
+        {
+          e: "What is the wifi password?",
+          h: "Wifi password kya hai?",
+          c: "daily",
+        },
+        {
+          e: "Please keep your voice low.",
+          h: "Kripaya awaaz dhimi rakhein.",
+          c: "daily",
+        },
+        {
+          e: "I can hear you clearly now.",
+          h: "Ab main aapko saaf sun pa raha hoon.",
+          c: "daily",
+        },
+        {
+          e: "I need to top up my mobile balance.",
+          h: "Mujhe mobile recharge karwaana hai.",
+          c: "daily",
+        },
+        {
+          e: "I didn't get your message.",
+          h: "Mujhe aapka message nahi mila.",
+          c: "daily",
+        },
+        {
+          e: "I completely agree with you.",
+          h: "Main aapse bilkul sahmat hoon.",
+          c: "daily",
+        },
+        { e: "I don't think so.", h: "Mujhe aisa nahi lagta.", c: "daily" },
+        {
+          e: "That's a very good idea.",
+          h: "Yeh ek bahut achha vichaar hai.",
+          c: "daily",
+        },
+        {
+          e: "Let's find a solution together.",
+          h: "Aao milke iska hal nikaalte hain.",
+          c: "daily",
+        },
+        {
+          e: "I made a mistake, I'm sorry.",
+          h: "Mujhse galti ho gayi, maafi.",
+          c: "daily",
+        },
+        {
+          e: "Let me try again.",
+          h: "Mujhe dobara koshish karne do.",
+          c: "daily",
+        },
+        {
+          e: "I will be more careful next time.",
+          h: "Agli baar aur dhyaan rakhooonga.",
+          c: "daily",
+        },
+        {
+          e: "Everyone makes mistakes sometimes.",
+          h: "Kabhi kabhi sab se galti hoti hai.",
+          c: "daily",
+        },
+        {
+          e: "Keep going, you're doing great.",
+          h: "Chalte raho, tum bahut achha kar rahe ho.",
+          c: "daily",
+        },
+        { e: "Never give up.", h: "Kabhi haar mat mano.", c: "daily" },
+        {
+          e: "Step by step, you will reach your goal.",
+          h: "Ek ek kadam se tum apna lakshya haasil karoge.",
+          c: "daily",
+        },
+        {
+          e: "I want to make new friends.",
+          h: "Main naye dost banana chahta hoon.",
+          c: "daily",
+        },
+        { e: "Let's stay in touch.", h: "Hum milte-julte rahein.", c: "daily" },
+        {
+          e: "Please add me on WhatsApp.",
+          h: "Kripaya mujhe WhatsApp par add karein.",
+          c: "daily",
+        },
+        // Work
+        {
+          e: "Can we schedule a meeting for tomorrow?",
+          h: "Kya hum kal ke liye meeting fix kar sakte hain?",
+          c: "work",
+        },
+        {
+          e: "Please send me the report by end of day.",
+          h: "Kripaya din khatam hone tak report bhej dijiye.",
+          c: "work",
+        },
+        {
+          e: "The deadline is this Friday.",
+          h: "Deadline is Shukravar hai.",
+          c: "work",
+        },
+        {
+          e: "I have an online meeting at 3 pm.",
+          h: "Mere 3 baje online meeting hai.",
+          c: "work",
+        },
+        {
+          e: "Can you explain this again please?",
+          h: "Kya aap ise dobara samjha sakte hain?",
+          c: "work",
+        },
+        {
+          e: "I will finish this project by tomorrow.",
+          h: "Main kal tak ye project khatam kar doonga.",
+          c: "work",
+        },
+        {
+          e: "Please check your email.",
+          h: "Kripaya apna email check karein.",
+          c: "work",
+        },
+        {
+          e: "I am working from home today.",
+          h: "Main aaj ghar se kaam kar raha hoon.",
+          c: "work",
+        },
+        {
+          e: "The client is happy with our work.",
+          h: "Client hamare kaam se khush hai.",
+          c: "work",
+        },
+        {
+          e: "I need your approval on this.",
+          h: "Mujhe is par aapki manzuri chahiye.",
+          c: "work",
+        },
+        {
+          e: "Can you share the document with me?",
+          h: "Kya aap document mere saath share karenge?",
+          c: "work",
+        },
+        {
+          e: "I'll be late to the office today.",
+          h: "Main aaj office late pahunachoonga.",
+          c: "work",
+        },
+        {
+          e: "Please keep this information confidential.",
+          h: "Kripaya ye jaankari gupt rakhein.",
+          c: "work",
+        },
+        {
+          e: "I am going for a job interview today.",
+          h: "Main aaj naukri ke liye saakshaatkaar dene ja raha hoon.",
+          c: "work",
+        },
+        {
+          e: "What is your experience in this field?",
+          h: "Is field mein aapka kitna anubhav hai?",
+          c: "work",
+        },
+        {
+          e: "We need to reduce the budget.",
+          h: "Hume budget kam karna hoga.",
+          c: "work",
+        },
+        {
+          e: "The project is on track.",
+          h: "Project sahi raste par hai.",
+          c: "work",
+        },
+        {
+          e: "I have a lot of pending work.",
+          h: "Mere paas bahut saara lamba kaam hai.",
+          c: "work",
+        },
+        {
+          e: "Let's discuss this in detail.",
+          h: "Aayiye ise tafseel se baat karte hain.",
+          c: "work",
+        },
+        {
+          e: "Thank you for your help on this project.",
+          h: "Is project mein madad ke liye shukriya.",
+          c: "work",
+        },
+        {
+          e: "I would like to discuss this further.",
+          h: "Main iske baare mein aur baat karna chahta hoon.",
+          c: "work",
+        },
+        {
+          e: "Can we postpone the meeting?",
+          h: "Kya hum meeting aage badha sakte hain?",
+          c: "work",
+        },
+        {
+          e: "I will get back to you soon.",
+          h: "Main jald hi aapko jawaab doonga.",
+          c: "work",
+        },
+        {
+          e: "I have a video call in 10 minutes.",
+          h: "10 minute mein meri video call hai.",
+          c: "work",
+        },
+        {
+          e: "Let's collaborate on this.",
+          h: "Aao is par milke kaam karein.",
+          c: "work",
+        },
+        {
+          e: "I have an idea to share.",
+          h: "Mere paas ek idea hai share karne ke liye.",
+          c: "work",
+        },
+        {
+          e: "What do you think about this?",
+          h: "Aap iske baare mein kya sochte hain?",
+          c: "work",
+        },
+        {
+          e: "Your suggestion is very helpful.",
+          h: "Aapka sujhaav bahut kaam ka hai.",
+          c: "work",
+        },
+        {
+          e: "This is my business card.",
+          h: "Yeh mera business card hai.",
+          c: "work",
+        },
+        {
+          e: "Can I have your phone number?",
+          h: "Kya main aapka phone number le sakta hoon?",
+          c: "work",
+        },
+        {
+          e: "I need a few more days.",
+          h: "Mujhe kuch aur din chahiye.",
+          c: "work",
+        },
+        {
+          e: "Please confirm this by email.",
+          h: "Kripaya ise email par confirm karein.",
+          c: "work",
+        },
+        {
+          e: "The meeting has been rescheduled.",
+          h: "Meeting ki date badal gayi hai.",
+          c: "work",
+        },
+        {
+          e: "I'll send you the details shortly.",
+          h: "Main jald hi details bhejta hoon.",
+          c: "work",
+        },
+        { e: "Is the report ready?", h: "Kya report tayyar hai?", c: "work" },
+        {
+          e: "Please make the necessary changes.",
+          h: "Zaroori badlaav kar dijiye.",
+          c: "work",
+        },
+        {
+          e: "I need this urgently.",
+          h: "Mujhe yeh bahut zaroorat hai abhi.",
+          c: "work",
+        },
+        {
+          e: "Can you cover for me today?",
+          h: "Kya aaj aap meri jagah kaam kar sakte hain?",
+          c: "work",
+        },
+        {
+          e: "I have taken the day off.",
+          h: "Maine aaj chutti li hai.",
+          c: "work",
+        },
+        {
+          e: "The office will be closed on Friday.",
+          h: "Shukravar ko office band rahega.",
+          c: "work",
+        },
+        // Shopping
+        { e: "How much does this cost?", h: "Iska kitna daam hai?", c: "shop" },
+        {
+          e: "Do you have this in a smaller size?",
+          h: "Kya aapke paas yeh chhote size mein hai?",
+          c: "shop",
+        },
+        {
+          e: "Can I try this on?",
+          h: "Kya main yeh pehen ke dekh sakta hoon?",
+          c: "shop",
+        },
+        { e: "I'll take two of these.", h: "Main ye do loonga.", c: "shop" },
+        {
+          e: "Do you accept credit cards?",
+          h: "Kya aap credit card lete hain?",
+          c: "shop",
+        },
+        {
+          e: "Can I get a discount?",
+          h: "Kya mujhe kuch discount mil sakti hai?",
+          c: "shop",
+        },
+        { e: "Please give me the bill.", h: "Kripaya bill dijiye.", c: "shop" },
+        {
+          e: "I want to return this item.",
+          h: "Main yeh cheez wapas karna chahta hoon.",
+          c: "shop",
+        },
+        {
+          e: "Is there any offer on this?",
+          h: "Kya is par koi offer hai?",
+          c: "shop",
+        },
+        {
+          e: "I am just looking, thank you.",
+          h: "Main bas dekh raha hoon, shukriya.",
+          c: "shop",
+        },
+        {
+          e: "Do you have this in a different color?",
+          h: "Kya yeh doosre rang mein milega?",
+          c: "shop",
+        },
+        {
+          e: "When will this product be available?",
+          h: "Yeh product kab milega?",
+          c: "shop",
+        },
+        {
+          e: "Can I pay by UPI?",
+          h: "Kya main UPI se pay kar sakta hoon?",
+          c: "shop",
+        },
+        {
+          e: "Please give me the change.",
+          h: "Baki paisa dijiye please.",
+          c: "shop",
+        },
+        { e: "This is too expensive.", h: "Yeh bahut mehnga hai.", c: "shop" },
+        {
+          e: "Can you wrap this as a gift?",
+          h: "Kya aap ise gift wrap kar sakte hain?",
+          c: "shop",
+        },
+        {
+          e: "Is the warranty included?",
+          h: "Kya guarantee shaamil hai?",
+          c: "shop",
+        },
+        {
+          e: "I need a bag for this.",
+          h: "Mujhe iske liye ek bag chahiye.",
+          c: "shop",
+        },
+        {
+          e: "Where is the billing counter?",
+          h: "Billing counter kahan hai?",
+          c: "shop",
+        },
+        {
+          e: "This product is damaged.",
+          h: "Yeh product kharab hai.",
+          c: "shop",
+        },
+        {
+          e: "Can I get a refund?",
+          h: "Kya mujhe paise wapas milenge?",
+          c: "shop",
+        },
+        {
+          e: "What is the last date for return?",
+          h: "Wapas karne ki aakhri tarikh kya hai?",
+          c: "shop",
+        },
+        {
+          e: "Is this product original?",
+          h: "Kya yeh product asli hai?",
+          c: "shop",
+        },
+        {
+          e: "Can I order this online?",
+          h: "Kya main yeh online order kar sakta hoon?",
+          c: "shop",
+        },
+        {
+          e: "When will the delivery arrive?",
+          h: "Delivery kab aayegi?",
+          c: "shop",
+        },
+        {
+          e: "The delivery is late.",
+          h: "Delivery mein deri ho rahi hai.",
+          c: "shop",
+        },
+        {
+          e: "Can you reduce the price?",
+          h: "Kya keemat thodi kam ho sakti hai?",
+          c: "shop",
+        },
+        {
+          e: "I want the same item in a different size.",
+          h: "Mujhe same item doosre size mein chahiye.",
+          c: "shop",
+        },
+        {
+          e: "What are your shop timings?",
+          h: "Aapki dukaan kitne baje khulti band hoti hai?",
+          c: "shop",
+        },
+        {
+          e: "Do you have a home delivery option?",
+          h: "Kya ghar par delivery hoti hai?",
+          c: "shop",
+        },
+        // Feelings
+        {
+          e: "I am very happy today.",
+          h: "Main aaj bahut khush hoon.",
+          c: "feel",
+        },
+        {
+          e: "I feel a little nervous.",
+          h: "Main thoda ghabraaya hua hoon.",
+          c: "feel",
+        },
+        {
+          e: "Don't worry, everything will be fine.",
+          h: "Chinta mat karo, sab theek ho jayega.",
+          c: "feel",
+        },
+        {
+          e: "I am proud of what you have done.",
+          h: "Mujhe khushi hai jo tumne kiya.",
+          c: "feel",
+        },
+        { e: "I am sorry to hear that.", h: "Yeh sunke dukh hua.", c: "feel" },
+        { e: "You must be tired.", h: "Aap thake hue honge.", c: "feel" },
+        {
+          e: "I am so excited about this!",
+          h: "Main is baare mein bahut utsaahit hoon!",
+          c: "feel",
+        },
+        {
+          e: "I feel much better now.",
+          h: "Ab main bahut better feel kar raha hoon.",
+          c: "feel",
+        },
+        {
+          e: "I am stressed about the exam.",
+          h: "Mujhe exam ki chinta hai.",
+          c: "feel",
+        },
+        {
+          e: "I miss my family.",
+          h: "Mujhe apne parivaar ki yaad aati hai.",
+          c: "feel",
+        },
+        {
+          e: "I can't concentrate on work.",
+          h: "Main kaam par dhyaan nahi laga pa raha.",
+          c: "feel",
+        },
+        {
+          e: "I am disappointed with the result.",
+          h: "Main result se niraash hoon.",
+          c: "feel",
+        },
+        {
+          e: "I'm really grateful for your help.",
+          h: "Main aapki madad ke liye sach mein aabhaari hoon.",
+          c: "feel",
+        },
+        {
+          e: "I feel so lonely sometimes.",
+          h: "Kabhi kabhi mujhe bahut akela lagta hai.",
+          c: "feel",
+        },
+        {
+          e: "I am confused about what to do.",
+          h: "Mujhe samajh nahi aa raha kya karoon.",
+          c: "feel",
+        },
+        {
+          e: "You look a little sad today.",
+          h: "Aap aaj thode udaas lag rahe hain.",
+          c: "feel",
+        },
+        {
+          e: "I am really happy for you.",
+          h: "Main aapke liye bahut khush hoon.",
+          c: "feel",
+        },
+        {
+          e: "I feel much more relaxed now.",
+          h: "Ab mujhe bahut sukoon mil raha hai.",
+          c: "feel",
+        },
+        {
+          e: "I'm scared of making a mistake.",
+          h: "Mujhe galti karne ka dar hai.",
+          c: "feel",
+        },
+        {
+          e: "This means a lot to me.",
+          h: "Yeh mere liye bahut zaroori hai.",
+          c: "feel",
+        },
+        {
+          e: "I really appreciate your support.",
+          h: "Main sach mein aapke saath ka shukriya karta hoon.",
+          c: "feel",
+        },
+        {
+          e: "You have been very kind to me.",
+          h: "Aap mere saath bahut achhe rahe hain.",
+          c: "feel",
+        },
+        {
+          e: "I will never forget this.",
+          h: "Main yeh kabhi nahi bhooloonga.",
+          c: "feel",
+        },
+        { e: "I believe in you.", h: "Mujhe tumpar bharosa hai.", c: "feel" },
+        { e: "You can do this.", h: "Tum yeh kar sakte ho.", c: "feel" },
+        {
+          e: "I am so proud of you.",
+          h: "Mujhe tumpar bahut garv hai.",
+          c: "feel",
+        },
+        { e: "You deserve the best.", h: "Aap best ke haqdaar ho.", c: "feel" },
+        {
+          e: "Everything happens for a reason.",
+          h: "Har cheez kisi wajah se hoti hai.",
+          c: "feel",
+        },
+        {
+          e: "I have a lot of hope.",
+          h: "Mere andar bahut ummeed hai.",
+          c: "feel",
+        },
+        {
+          e: "Cheer up, things will get better.",
+          h: "Himmat raho, sab theek ho jaayega.",
+          c: "feel",
+        },
+        // Travel
+        {
+          e: "What is the ticket price to Bangalore?",
+          h: "Bangalore ka ticket kitne ka hai?",
+          c: "travel",
+        },
+        {
+          e: "Which platform does the Delhi train leave from?",
+          h: "Delhi train kis platform se jaati hai?",
+          c: "travel",
+        },
+        {
+          e: "Is the train on time?",
+          h: "Kya train samay par hai?",
+          c: "travel",
+        },
+        {
+          e: "How long does it take to reach the airport?",
+          h: "Airport pahunchne mein kitna samay lagta hai?",
+          c: "travel",
+        },
+        {
+          e: "Can I change my seat?",
+          h: "Kya main apni seat badal sakta hoon?",
+          c: "travel",
+        },
+        {
+          e: "I have lost my luggage.",
+          h: "Mera samaan kho gaya hai.",
+          c: "travel",
+        },
+        {
+          e: "Where is the nearest bus stop?",
+          h: "Sabse paas ka bus stop kahan hai?",
+          c: "travel",
+        },
+        {
+          e: "Please book a taxi for me.",
+          h: "Kripaya mere liye taxi book karein.",
+          c: "travel",
+        },
+        {
+          e: "How far is the hotel from here?",
+          h: "Hotel yahan se kitna door hai?",
+          c: "travel",
+        },
+        {
+          e: "I need to check in to the hotel.",
+          h: "Mujhe hotel mein check in karna hai.",
+          c: "travel",
+        },
+        {
+          e: "Can I have a window seat please?",
+          h: "Kripaya mujhe khidki waali seat dijiye.",
+          c: "travel",
+        },
+        {
+          e: "My flight has been delayed.",
+          h: "Meri flight mein deri ho gayi hai.",
+          c: "travel",
+        },
+        {
+          e: "Is this the right way to the station?",
+          h: "Kya station ka rasta yahi hai?",
+          c: "travel",
+        },
+        {
+          e: "Please turn left at the traffic signal.",
+          h: "Traffic signal par baayin taraf mudna.",
+          c: "travel",
+        },
+        {
+          e: "I am here for the first time.",
+          h: "Main pehli baar yahan aaya hoon.",
+          c: "travel",
+        },
+        {
+          e: "Can you show me on the map?",
+          h: "Kya aap mujhe naksha mein dikha sakte hain?",
+          c: "travel",
+        },
+        {
+          e: "I need a single room for two nights.",
+          h: "Mujhe do raaton ke liye ek kamra chahiye.",
+          c: "travel",
+        },
+        {
+          e: "What time is the last bus?",
+          h: "Aakhri bus kab hai?",
+          c: "travel",
+        },
+        {
+          e: "I am traveling alone.",
+          h: "Main akele safar kar raha hoon.",
+          c: "travel",
+        },
+        {
+          e: "We are going the wrong way.",
+          h: "Hum galat raste ja rahe hain.",
+          c: "travel",
+        },
+        {
+          e: "Let's take the shortcut.",
+          h: "Chhoti raah lete hain.",
+          c: "travel",
+        },
+        {
+          e: "I know this area very well.",
+          h: "Mujhe yeh ilaka achhi tarah se pata hai.",
+          c: "travel",
+        },
+        {
+          e: "This is a very busy road.",
+          h: "Yeh bahut busy sadak hai.",
+          c: "travel",
+        },
+        {
+          e: "How many stops are left?",
+          h: "Kitne station aur baaki hain?",
+          c: "travel",
+        },
+        {
+          e: "This seat is reserved.",
+          h: "Yeh seat reserved hai.",
+          c: "travel",
+        },
+        {
+          e: "Please confirm this booking.",
+          h: "Kripaya is booking ki confirm karein.",
+          c: "travel",
+        },
+        {
+          e: "I want to cancel my reservation.",
+          h: "Main apna reservation cancel karna chahta hoon.",
+          c: "travel",
+        },
+        {
+          e: "Is breakfast included?",
+          h: "Kya naashta shaamil hai?",
+          c: "travel",
+        },
+        {
+          e: "Can I get an early check-in?",
+          h: "Kya early check-in ho sakta hai?",
+          c: "travel",
+        },
+        {
+          e: "I need a late checkout.",
+          h: "Mujhe late checkout chahiye.",
+          c: "travel",
+        },
+        {
+          e: "The room is very cold.",
+          h: "Kamra bahut thanda hai.",
+          c: "travel",
+        },
+        {
+          e: "Can you bring more blankets?",
+          h: "Kya aap aur rajaai la sakte hain?",
+          c: "travel",
+        },
+        {
+          e: "Please give me a wake-up call at 6 am.",
+          h: "6 baje wake-up call dijiyega.",
+          c: "travel",
+        },
+        {
+          e: "I need to extend my stay.",
+          h: "Mujhe yahan aur rukna hai.",
+          c: "travel",
+        },
+        { e: "I lost my wallet.", h: "Mera batua kho gaya.", c: "travel" },
+        {
+          e: "Please help me, I'm lost.",
+          h: "Kripaya madad karein, main rasta bhool gaya hoon.",
+          c: "travel",
+        },
+        {
+          e: "I want to explore the city.",
+          h: "Main shehar ghoomna chahta hoon.",
+          c: "travel",
+        },
+        {
+          e: "Please recommend some tourist spots.",
+          h: "Kripaya kuch tourism jagah bataiye.",
+          c: "travel",
+        },
+        {
+          e: "How do I get to the museum?",
+          h: "Museum kaise pahunchein?",
+          c: "travel",
+        },
+        {
+          e: "Is this place safe at night?",
+          h: "Kya yeh jagah raat mein surakshit hai?",
+          c: "travel",
+        },
+        // Food
+        {
+          e: "Can I see the menu please?",
+          h: "Kripaya menu dikhaiye.",
+          c: "food",
+        },
+        {
+          e: "What do you recommend?",
+          h: "Aap kya recommend karenge?",
+          c: "food",
+        },
+        { e: "I am vegetarian.", h: "Main shakahaari hoon.", c: "food" },
+        {
+          e: "This food is very tasty.",
+          h: "Yeh khaana bahut swadisht hai.",
+          c: "food",
+        },
+        {
+          e: "Can I get extra spice?",
+          h: "Kya thoda aur teekha ho sakta hai?",
+          c: "food",
+        },
+        {
+          e: "I am allergic to peanuts.",
+          h: "Mujhe moongfali se allergy hai.",
+          c: "food",
+        },
+        {
+          e: "Please pack this food to take away.",
+          h: "Kripaya yeh khaana parcel karein.",
+          c: "food",
+        },
+        {
+          e: "Can I have one more cup of tea?",
+          h: "Ek aur cup chai mil sakti hai?",
+          c: "food",
+        },
+        {
+          e: "The food is too salty.",
+          h: "Khaane mein namak zyada hai.",
+          c: "food",
+        },
+        {
+          e: "Can we split the bill?",
+          h: "Kya hum bill aadha aadha kar sakte hain?",
+          c: "food",
+        },
+        {
+          e: "I would like to order a coffee.",
+          h: "Mujhe ek coffee order karni hai.",
+          c: "food",
+        },
+        {
+          e: "How long will the food take?",
+          h: "Khaana aane mein kitna samay lagega?",
+          c: "food",
+        },
+        {
+          e: "I don't eat non-vegetarian food.",
+          h: "Main maansahaari khaana nahi khaata.",
+          c: "food",
+        },
+        {
+          e: "Can you make it less spicy?",
+          h: "Kya ise kam teekha bana sakte hain?",
+          c: "food",
+        },
+        {
+          e: "This sweet is very good.",
+          h: "Yeh mithai bahut achhi hai.",
+          c: "food",
+        },
+        {
+          e: "I am very hungry.",
+          h: "Mujhe bahut bhookh lagi hai.",
+          c: "food",
+        },
+        {
+          e: "The food here is very fresh.",
+          h: "Yahan ka khaana bahut taaza hai.",
+          c: "food",
+        },
+        {
+          e: "Can I get some water?",
+          h: "Kya paani mil sakta hai?",
+          c: "food",
+        },
+        {
+          e: "Do you have any special offer today?",
+          h: "Kya aaj koi special offer hai?",
+          c: "food",
+        },
+        {
+          e: "I will come again next time.",
+          h: "Main agli baar phir aaunga.",
+          c: "food",
+        },
+        {
+          e: "Can I have a glass of water please?",
+          h: "Ek gilaas paani mil sakta hai kya?",
+          c: "food",
+        },
+        {
+          e: "I prefer tea over coffee.",
+          h: "Main coffee se zyada chai pasand karta hoon.",
+          c: "food",
+        },
+        {
+          e: "Can you recommend a good restaurant near here?",
+          h: "Kya aap yahan paas koi achha restaurant bata sakte hain?",
+          c: "food",
+        },
+        {
+          e: "The food was excellent.",
+          h: "Khaana bahut badhiya tha.",
+          c: "food",
+        },
+        {
+          e: "I would like to try something new.",
+          h: "Mujhe kuch naya try karna hai.",
+          c: "food",
+        },
+        {
+          e: "Is this dish available today?",
+          h: "Kya yeh dish aaj available hai?",
+          c: "food",
+        },
+        {
+          e: "Can I get extra bread please?",
+          h: "Kya thodi aur roti mil sakti hai?",
+          c: "food",
+        },
+        {
+          e: "The portion is very large.",
+          h: "Khaane ki matra bahut zyada hai.",
+          c: "food",
+        },
+        {
+          e: "I'm full, thank you.",
+          h: "Main bhar gaya, shukriya.",
+          c: "food",
+        },
+        {
+          e: "This is the best food I've had.",
+          h: "Yeh sabse achha khaana tha jo maine khaaya.",
+          c: "food",
+        },
+        // Questions
+        {
+          e: "Could you please repeat that?",
+          h: "Kya aap dobara keh sakte hain?",
+          c: "ask",
+        },
+        {
+          e: "Can you speak slowly please?",
+          h: "Kripaya dheere boliye.",
+          c: "ask",
+        },
+        {
+          e: "What do you mean by that?",
+          h: "Aapka matlab kya hai isse?",
+          c: "ask",
+        },
+        { e: "I did not understand.", h: "Mujhe samajh nahi aaya.", c: "ask" },
+        {
+          e: "Can you explain it in simple words?",
+          h: "Kya aap ise aasaan shabdon mein samjha sakte hain?",
+          c: "ask",
+        },
+        { e: "Where can I find this?", h: "Yeh kahan milega?", c: "ask" },
+        {
+          e: "Is this available online?",
+          h: "Kya yeh online milta hai?",
+          c: "ask",
+        },
+        { e: "What is your name?", h: "Aapka naam kya hai?", c: "ask" },
+        { e: "Where are you from?", h: "Aap kahan se hain?", c: "ask" },
+        {
+          e: "What do you do for work?",
+          h: "Aap kaam mein kya karte hain?",
+          c: "ask",
+        },
+        {
+          e: "How long will this take?",
+          h: "Isme kitna time lagega?",
+          c: "ask",
+        },
+        {
+          e: "Can you help me with this?",
+          h: "Kya aap isme meri madad kar sakte hain?",
+          c: "ask",
+        },
+        { e: "What time does it open?", h: "Yeh kab khulta hai?", c: "ask" },
+        {
+          e: "Is this the right address?",
+          h: "Kya yeh sahi pata hai?",
+          c: "ask",
+        },
+        {
+          e: "Can I use your pen?",
+          h: "Kya main aapka pen le sakta hoon?",
+          c: "ask",
+        },
+        {
+          e: "Do you speak English?",
+          h: "Kya aap angrezi bolte hain?",
+          c: "ask",
+        },
+        { e: "What is the price?", h: "Kya keemat hai?", c: "ask" },
+        { e: "Is this seat taken?", h: "Kya yeh seat khaali hai?", c: "ask" },
+        {
+          e: "Can you give me directions?",
+          h: "Kya aap rasta bata sakte hain?",
+          c: "ask",
+        },
+        { e: "When will you be free?", h: "Aap kab free honge?", c: "ask" },
+        { e: "Where should we meet?", h: "Hum kahan milein?", c: "ask" },
+        { e: "How do I get there?", h: "Wahan kaise pahunchein?", c: "ask" },
+        { e: "What is today's date?", h: "Aaj ki tarikh kya hai?", c: "ask" },
+        {
+          e: "Who is responsible for this?",
+          h: "Iske liye kaun zimmedaar hai?",
+          c: "ask",
+        },
+        { e: "Why is this happening?", h: "Yeh kyun ho raha hai?", c: "ask" },
+        {
+          e: "Which is better?",
+          h: "Dono mein se konsa behtar hai?",
+          c: "ask",
+        },
+        {
+          e: "Can you show me how?",
+          h: "Kya aap mujhe dikha sakte hain kaise?",
+          c: "ask",
+        },
+        { e: "What happened?", h: "Kya hua?", c: "ask" },
+        { e: "Is everything okay?", h: "Sab theek hai?", c: "ask" },
+        { e: "Do you need anything?", h: "Kya aapko kuch chahiye?", c: "ask" },
+        // Time
+        {
+          e: "I will be there in 10 minutes.",
+          h: "Main 10 minute mein aa jaaunga.",
+          c: "time",
+        },
+        {
+          e: "The meeting starts at 9 am.",
+          h: "Meeting 9 baje shuru hogi.",
+          c: "time",
+        },
+        {
+          e: "I have been waiting for an hour.",
+          h: "Main ek ghante se intezaar kar raha hoon.",
+          c: "time",
+        },
+        {
+          e: "We will meet next Monday.",
+          h: "Hum agle Somvaar milenge.",
+          c: "time",
+        },
+        {
+          e: "I haven't slept for two days.",
+          h: "Main do din se soya nahi hoon.",
+          c: "time",
+        },
+        { e: "It's already 5 o'clock.", h: "Abhi 5 baj gaye hain.", c: "time" },
+        {
+          e: "I'll call you in the evening.",
+          h: "Shaam ko aapko phone karoonga.",
+          c: "time",
+        },
+        {
+          e: "We have a holiday next week.",
+          h: "Agle hafte chutti hai.",
+          c: "time",
+        },
+        {
+          e: "The shop will close in 15 minutes.",
+          h: "Dukaan 15 minute mein band ho jaayegi.",
+          c: "time",
+        },
+        { e: "I came back yesterday.", h: "Main kal wapas aaya.", c: "time" },
+        {
+          e: "See you this weekend.",
+          h: "Is weekend mein milenge.",
+          c: "time",
+        },
+        {
+          e: "The train leaves at half past three.",
+          h: "Train saadhe teen baje chalti hai.",
+          c: "time",
+        },
+        {
+          e: "I've been here since morning.",
+          h: "Main subah se yahan hoon.",
+          c: "time",
+        },
+        {
+          e: "How long have you been waiting?",
+          h: "Aap kitni der se intezaar kar rahe hain?",
+          c: "time",
+        },
+        {
+          e: "I'll finish this by tonight.",
+          h: "Main yeh aaj raat tak khatam kar doonga.",
+          c: "time",
+        },
+        { e: "Let's meet at noon.", h: "Dopahar mein milte hain.", c: "time" },
+        {
+          e: "It has been a very long day.",
+          h: "Bahut lamba din raha aaj.",
+          c: "time",
+        },
+        {
+          e: "I am usually free on Sundays.",
+          h: "Main aam taur par Itwar ko khali hota hoon.",
+          c: "time",
+        },
+        {
+          e: "This happened last year.",
+          h: "Yeh pichhle saal hua tha.",
+          c: "time",
+        },
+        {
+          e: "I will be back in two hours.",
+          h: "Main do ghante mein wapas aa jaaunga.",
+          c: "time",
+        },
+        {
+          e: "I go for a walk every morning.",
+          h: "Main har subah sair karne jaata hoon.",
+          c: "time",
+        },
+        {
+          e: "I wake up early on weekdays.",
+          h: "Main weekdays mein jaldi uthta hoon.",
+          c: "time",
+        },
+        {
+          e: "He calls me every Sunday.",
+          h: "Woh mujhe har Itwar call karta hai.",
+          c: "time",
+        },
+        {
+          e: "The meeting was postponed to next week.",
+          h: "Meeting agle hafte ke liye badh gayi.",
+          c: "time",
+        },
+        {
+          e: "I have not seen him in months.",
+          h: "Mahino se unse nahi mila.",
+          c: "time",
+        },
+        {
+          e: "The event starts in the evening.",
+          h: "Karyakram shaam mein shuru hoga.",
+          c: "time",
+        },
+        { e: "Please be on time.", h: "Kripaya samay par aayein.", c: "time" },
+        {
+          e: "I overslept this morning.",
+          h: "Main aaj subah bahut deri se uthna.",
+          c: "time",
+        },
+        { e: "We will leave at dawn.", h: "Hum subahe nikaalenge.", c: "time" },
+        {
+          e: "I just arrived two minutes ago.",
+          h: "Main abhi do minute pehle pahuncha.",
+          c: "time",
+        },
+        // Health
+        { e: "I have a headache.", h: "Mujhe sirdard hai.", c: "daily" },
+        {
+          e: "I need to see a doctor.",
+          h: "Mujhe doctor se milna hai.",
+          c: "daily",
+        },
+        {
+          e: "Please give me this medicine.",
+          h: "Kripaya yeh davaai dijiye.",
+          c: "daily",
+        },
+        {
+          e: "I have a fever since last night.",
+          h: "Mujhe kal raat se bukhar hai.",
+          c: "daily",
+        },
+        {
+          e: "How many times should I take this medicine?",
+          h: "Yeh davaai din mein kitni baar leni hai?",
+          c: "daily",
+        },
+        { e: "I am diabetic.", h: "Mujhe sugar hai.", c: "daily" },
+        {
+          e: "Do you have a cough syrup?",
+          h: "Kya aapke paas khaansi ki davaai hai?",
+          c: "daily",
+        },
+        {
+          e: "I have an appointment with the doctor today.",
+          h: "Aaj mera doctor se appointment hai.",
+          c: "daily",
+        },
+        {
+          e: "I am feeling much better now.",
+          h: "Ab main bahut better feel kar raha hoon.",
+          c: "daily",
+        },
+        {
+          e: "Please call an ambulance.",
+          h: "Kripaya ambulance bulaiye.",
+          c: "daily",
+        },
+      ];
+
+      let currentTab = "words";
+      let searchTerm = "";
+      let activeWordType = "all";
+      let activeSenCat = "all";
+
+      const wordTypeCats = [
+        { id: "all", label: "All", icon: "fa-list" },
+        { id: "phrase", label: "Phrases", icon: "fa-comment-dots" },
+        { id: "verb", label: "Verbs", icon: "fa-person-running" },
+        { id: "noun", label: "Nouns", icon: "fa-tag" },
+        { id: "adj", label: "Adjectives", icon: "fa-star" },
+        { id: "adv", label: "Adverbs", icon: "fa-clock" },
+      ];
+
+      const senCatList = [
+        { id: "all", label: "All", icon: "fa-list" },
+        { id: "greet", label: "Greetings", icon: "fa-hands" },
+        { id: "daily", label: "Daily Life", icon: "fa-sun" },
+        { id: "work", label: "Work", icon: "fa-briefcase" },
+        { id: "shop", label: "Shopping", icon: "fa-bag-shopping" },
+        { id: "feel", label: "Feelings", icon: "fa-heart" },
+        { id: "travel", label: "Travel", icon: "fa-plane" },
+        { id: "food", label: "Food", icon: "fa-utensils" },
+        { id: "ask", label: "Questions", icon: "fa-circle-question" },
+        { id: "time", label: "Time", icon: "fa-clock" },
+      ];
+
+      const badgeClasses = {
+        phrase: {
+          bg: "rgba(255,217,61,0.15)",
+          color: "#ffd93d",
+          label: "Phrase",
+        },
+        verb: { bg: "rgba(78,205,196,0.15)", color: "#4ecdc4", label: "Verb" },
+        noun: { bg: "rgba(124,106,255,0.15)", color: "#7c6aff", label: "Noun" },
+        adj: { bg: "rgba(255,107,107,0.15)", color: "#ff6b6b", label: "Adj" },
+        adv: { bg: "rgba(255,167,61,0.15)", color: "#ff9a3c", label: "Adv" },
+      };
+
+      function toggleTheme() {
+        const html = document.documentElement;
+        const isDark = html.getAttribute("data-theme") === "dark";
+        html.setAttribute("data-theme", isDark ? "light" : "dark");
+        document.getElementById("themeBtn").innerHTML =
+          isDark ?
+            '<i class="fa-solid fa-sun"></i>'
+          : '<i class="fa-solid fa-moon"></i>';
+      }
+
+      function switchTab(tab) {
+        currentTab = tab;
+        searchTerm = "";
+        activeWordType = "all";
+        activeSenCat = "all";
+        document.getElementById("search").value = "";
+        document.getElementById("clearBtn").style.display = "none";
+        document.getElementById("tab-words").className =
+          "tab-btn" + (tab === "words" ? " active" : "");
+        document.getElementById("tab-sentences").className =
+          "tab-btn" + (tab === "sentences" ? " active" : "");
+        buildFilters();
+        render();
+      }
+
+      function handleSearch(val) {
+        searchTerm = val.toLowerCase();
+        document.getElementById("clearBtn").style.display =
+          val ? "flex" : "none";
+        render();
+      }
+
+      function clearSearch() {
+        searchTerm = "";
+        document.getElementById("search").value = "";
+        document.getElementById("clearBtn").style.display = "none";
+        render();
+      }
+
+      function setFilter(id) {
+        if (currentTab === "words") activeWordType = id;
+        else activeSenCat = id;
+        buildFilters();
+        render();
+      }
+
+      function buildFilters() {
+        const cats = currentTab === "words" ? wordTypeCats : senCatList;
+        const active = currentTab === "words" ? activeWordType : activeSenCat;
+        const wrap = document.getElementById("catFilters");
+        wrap.innerHTML =
+          '<span class="cat-lbl"><i class="fa-solid fa-filter" style="font-size:10px"></i> Filter:</span>';
+        cats.forEach((c) => {
+          const cc = catColors[c.id] || {};
+          const isActive = active === c.id;
+          const btn = document.createElement("button");
+          btn.className = "cat-btn" + (isActive ? " active" : "");
+          btn.innerHTML = `<i class="fa-solid ${c.icon}" style="font-size:10px"></i> ${c.label}`;
+          if (isActive && c.id !== "all") {
+            btn.style.background = cc.bg || "rgba(124,106,255,0.2)";
+            btn.style.color = cc.text || "#7c6aff";
+            btn.style.borderColor = cc.text || "#7c6aff";
+          } else if (isActive) {
+            btn.style.background = "var(--accent)";
+            btn.style.color = "#fff";
+            btn.style.borderColor = "var(--accent)";
+          }
+          btn.onclick = () => setFilter(c.id);
+          wrap.appendChild(btn);
+        });
+      }
+
+      function copyText(txt, btn) {
+        navigator.clipboard.writeText(txt).then(() => {
+          btn.innerHTML = '<i class="fa-solid fa-check"></i>';
+          btn.style.background = "var(--accent2)";
+          btn.style.color = "#fff";
+          setTimeout(() => {
+            btn.innerHTML = '<i class="fa-regular fa-copy"></i>';
+            btn.style.background = "";
+            btn.style.color = "";
+          }, 1500);
+          showToast("Copied: " + txt.substring(0, 40));
+        });
+      }
+
+      function showToast(msg) {
+        const t = document.getElementById("toast");
+        document.getElementById("toastMsg").textContent = msg;
+        t.classList.add("show");
+        setTimeout(() => t.classList.remove("show"), 2500);
+      }
+
+      function render() {
+        const area = document.getElementById("contentArea");
+        let html = "";
+
+        if (currentTab === "words") {
+          let filtered = words.filter((w, i) => {
+            const matchSearch =
+              !searchTerm ||
+              w.w.toLowerCase().includes(searchTerm) ||
+              w.h.toLowerCase().includes(searchTerm);
+            const matchType =
+              activeWordType === "all" || w.t === activeWordType;
+            return matchSearch && matchType;
+          });
+          // dedupe by word
+          const seen = new Set();
+          filtered = filtered.filter((w) => {
+            if (seen.has(w.w.toLowerCase())) return false;
+            seen.add(w.w.toLowerCase());
+            return true;
+          });
+
+          document.getElementById("showCount").textContent = filtered.length;
+          document.getElementById("progressBar").style.width =
+            Math.round((filtered.length / words.length) * 100) + "%";
+          document.getElementById("resultCount").textContent =
+            `Showing ${filtered.length} of ${words.length} words`;
+
+          if (!filtered.length) {
+            area.innerHTML = `<div class="empty-state"><i class="fa-solid fa-magnifying-glass"></i><p>No words found for "<strong>${searchTerm}</strong>"</p></div>`;
+            return;
+          }
+
+          if (activeWordType === "all" && !searchTerm) {
+            const groups = {};
+            const order = ["phrase", "verb", "noun", "adj", "adv"];
+            const labels = {
+              phrase: "Phrases & Expressions",
+              verb: "Verbs",
+              noun: "Nouns",
+              adj: "Adjectives",
+              adv: "Adverbs & Time",
+            };
+            const icons = {
+              phrase: "fa-comment-dots",
+              verb: "fa-person-running",
+              noun: "fa-tag",
+              adj: "fa-star",
+              adv: "fa-clock",
+            };
+            const groupColors = {
+              phrase: "#ffd93d",
+              verb: "#4ecdc4",
+              noun: "#7c6aff",
+              adj: "#ff6b6b",
+              adv: "#ff9a3c",
+            };
+            filtered.forEach((w) => {
+              if (!groups[w.t]) groups[w.t] = [];
+              groups[w.t].push(w);
+            });
+            order.forEach((t) => {
+              if (!groups[t]) return;
+              html += `<div class="section-head">
+          <div class="section-head-icon" style="background:${groupColors[t]}22">
+            <i class="fa-solid ${icons[t]}" style="color:${groupColors[t]};font-size:12px"></i>
+          </div>
+          <span class="section-head-title">${labels[t]}</span>
+          <span class="section-head-count">${groups[t].length}</span>
+        </div>
+        <div class="words-grid">`;
+              groups[t].forEach((w, i) => {
+                const b = badgeClasses[w.t] || badgeClasses.phrase;
+                const globalIdx =
+                  words.findIndex((x) => x.w === w.w && x.t === w.t) + 1;
+                html += `<div class="word-card" style="animation-delay:${(i % 20) * 0.02}s">
+            <div class="word-top">
+              <span class="word-num">#${globalIdx}</span>
+              <span class="word-badge" style="background:${b.bg};color:${b.color}">${b.label}</span>
+            </div>
+            <div class="word-en">${w.w}</div>
+            <div class="word-hi hindi">${w.h}</div>
+          </div>`;
+              });
+              html += "</div>";
+            });
+          } else {
+            html = '<div class="words-grid">';
+            filtered.forEach((w, i) => {
+              const b = badgeClasses[w.t] || badgeClasses.phrase;
+              const globalIdx =
+                words.findIndex((x) => x.w === w.w && x.t === w.t) + 1;
+              html += `<div class="word-card" style="animation-delay:${(i % 20) * 0.02}s">
+          <div class="word-top">
+            <span class="word-num">#${globalIdx}</span>
+            <span class="word-badge" style="background:${b.bg};color:${b.color}">${b.label}</span>
+          </div>
+          <div class="word-en">${w.w}</div>
+          <div class="word-hi hindi">${w.h}</div>
+        </div>`;
+            });
+            html += "</div>";
+          }
+        } else {
+          let filtered = sentences.filter((s) => {
+            const matchSearch =
+              !searchTerm ||
+              s.e.toLowerCase().includes(searchTerm) ||
+              s.h.toLowerCase().includes(searchTerm);
+            const matchCat = activeSenCat === "all" || s.c === activeSenCat;
+            return matchSearch && matchCat;
+          });
+
+          document.getElementById("showCount").textContent = filtered.length;
+          document.getElementById("progressBar").style.width =
+            Math.round((filtered.length / sentences.length) * 100) + "%";
+          document.getElementById("resultCount").textContent =
+            `Showing ${filtered.length} of ${sentences.length} sentences`;
+
+          if (!filtered.length) {
+            area.innerHTML = `<div class="empty-state"><i class="fa-solid fa-magnifying-glass"></i><p>No sentences found for "<strong>${searchTerm}</strong>"</p></div>`;
+            return;
+          }
+
+          if (activeSenCat === "all" && !searchTerm) {
+            const groups = {};
+            filtered.forEach((s) => {
+              if (!groups[s.c]) groups[s.c] = [];
+              groups[s.c].push(s);
+            });
+            Object.keys(groups).forEach((cat) => {
+              const cc = catColors[cat] || {
+                text: "#7c6aff",
+                bg: "rgba(124,106,255,0.1)",
+                icon: "fa-comment",
+                label: cat,
+              };
+              html += `<div class="section-head">
+          <div class="section-head-icon" style="background:${cc.bg}">
+            <i class="fa-solid ${cc.icon}" style="color:${cc.text};font-size:12px"></i>
+          </div>
+          <span class="section-head-title">${cc.label}</span>
+          <span class="section-head-count">${groups[cat].length}</span>
+        </div>
+        <div class="sentences-list">`;
+              groups[cat].forEach((s, i) => {
+                const globalIdx = sentences.findIndex((x) => x.e === s.e) + 1;
+                html += `<div class="sen-card" style="animation-delay:${(i % 20) * 0.02}s">
+            <div class="sen-idx">#${globalIdx}</div>
+            <div class="sen-body">
+              <div class="sen-en">${s.e}</div>
+              <div class="sen-hi hindi">${s.h}</div>
+            </div>
+            <div class="sen-right">
+              <span class="sen-badge" style="background:${cc.bg};color:${cc.text}">${cc.label}</span>
+              <button class="copy-btn" onclick="copyText('${s.e.replace(/'/g, "\\'")}',this)" title="Copy sentence"><i class="fa-regular fa-copy"></i></button>
+            </div>
+          </div>`;
+              });
+              html += "</div>";
+            });
+          } else {
+            const cc = catColors[activeSenCat] || {
+              text: "#7c6aff",
+              bg: "rgba(124,106,255,0.1)",
+              label: "Sentence",
+              icon: "fa-comment",
+            };
+            html = '<div class="sentences-list">';
+            filtered.forEach((s, i) => {
+              const globalIdx = sentences.findIndex((x) => x.e === s.e) + 1;
+              html += `<div class="sen-card" style="animation-delay:${(i % 20) * 0.02}s">
+          <div class="sen-idx">#${globalIdx}</div>
+          <div class="sen-body">
+            <div class="sen-en">${s.e}</div>
+            <div class="sen-hi hindi">${s.h}</div>
+          </div>
+          <div class="sen-right">
+            <span class="sen-badge" style="background:${cc.bg};color:${cc.text}">${cc.label}</span>
+            <button class="copy-btn" onclick="copyText('${s.e.replace(/'/g, "\\'")}',this)" title="Copy sentence"><i class="fa-regular fa-copy"></i></button>
+          </div>
+        </div>`;
+            });
+            html += "</div>";
+          }
+        }
+
+        area.innerHTML = html;
+      }
+
+      // Init
+      buildFilters();
+      render();
+    </script>
+  </body>
+</html>
